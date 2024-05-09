@@ -8,7 +8,7 @@ Resumen de comandos útiles de las diferentes utilidades
 # Pentesting
   Reconocimiento     
        Lista equipos en la red local<br>
-       * nmap 192.168.10/24 -sL
+       * nmap 192.168.10/24 -sL<br>
        * netdiscover 
 
 
