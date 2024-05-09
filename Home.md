@@ -6,11 +6,10 @@ Resumen de comandos útiles de las diferentes utilidades
   Análisis de memoria con volatility
 
 # Pentesting
-  Reconocimiento
-     - Nmap<br>
+  Reconocimiento     
        Lista equipos en la red local<br>
-       **nmap 192.168.10/24 -sL**
-       **netdiscover **
+       * nmap 192.168.10/24 -sL
+       * netdiscover 
 
 
 
