@@ -1,6 +1,8 @@
-Welcome to the Ciberseguridad wiki!
+# Welcome to the Ciberseguridad wiki!
 
 ### Resumen de comandos útiles de las diferentes utilidades
+
+***
 
 # Análisis Forense
 
