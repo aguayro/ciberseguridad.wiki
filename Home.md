@@ -5,9 +5,10 @@
 ***
 
 # Análisis Forense
-
 ## Análisis de memoria con volatility
 
-
 # Pentesting
+  ## Reconocimiento
+     * Nmap
+
 
