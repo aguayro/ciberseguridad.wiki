@@ -11,6 +11,8 @@ Resumen de comandos útiles de las diferentes utilidades
        * nmap 192.168.10/24 -sL<br>
        * netdiscover
 
+       REsumen comandos https://tex2e.github.io/reverse-shell-generator/index.html
+
   Reverse shell generate<br>
        https://www.revshells.com/[revshells.com]
 
