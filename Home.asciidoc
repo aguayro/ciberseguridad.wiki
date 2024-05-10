@@ -17,6 +17,7 @@ Resumen de comandos útiles de las diferentes utilidades
        https://www.revshells.com/[revshells.com]
 
        https://cyberchef.org/[Herramienta encode, deconde...]
+       https://www.dcode.fr[Averiguar codificación]
 
   
 
