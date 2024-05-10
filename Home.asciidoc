@@ -10,8 +10,13 @@ Resumen de comandos útiles de las diferentes utilidades
        Lista equipos en la red local<br>
        * nmap 192.168.10/24 -sL<br>
        * netdiscover
-  Reverse shell<br>
-       * https://www.revshells.com/
+
+  Reverse shell generate<br>
+       https://www.revshells.com/[revshells.com]
+
+       https://gchq.github.io/CyberChef[Herramienta encode, deconde...]
+
+  
 
 
 
