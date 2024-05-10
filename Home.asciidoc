@@ -14,7 +14,7 @@ Resumen de comandos útiles de las diferentes utilidades
   Reverse shell generate<br>
        https://www.revshells.com/[revshells.com]
 
-       https://gchq.github.io/CyberChef[Herramienta encode, deconde...]
+       https://cyberchef.org/[Herramienta encode, deconde...]
 
   
 
