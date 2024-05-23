@@ -19,6 +19,7 @@ Resumen de comandos útiles de las diferentes utilidades
        https://cyberchef.org/[Herramienta encode, deconde...]
        https://www.dcode.fr[Averiguar codificación]
 
+<! -- https://medium.com/@mayank_prajapati/uncovering-vulnerabilities-within-the-wordpress-universe-763a74d82209 -->
   
 
 
