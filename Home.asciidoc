@@ -14,10 +14,10 @@ Resumen de comandos útiles de las diferentes utilidades
        Resumen comandos https://tex2e.github.io/reverse-shell-generator
 
   Reverse shell generate<br>
-       https://www.revshells.com/[revshells.com]
+       https://www.revshells.com/
 
-       https://cyberchef.org/[Herramienta encode, deconde...]
-       https://www.dcode.fr[Averiguar codificación]
+       https://cyberchef.org/
+       https://www.dcode.fr/
 
 <! -- https://medium.com/@mayank_prajapati/uncovering-vulnerabilities-within-the-wordpress-universe-763a74d82209 -->
   
