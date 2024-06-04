@@ -7,19 +7,16 @@ Resumen de comandos útiles de las diferentes utilidades
 
 # Pentesting
   Reconocimiento     
-       Lista equipos en la red local<br>
-       * nmap 192.168.10/24 -sL<br>
-       * netdiscover
 
        Resumen comandos https://tex2e.github.io/reverse-shell-generator
 
-  Reverse shell generate<br>
+  Reverse shell generate
        https://www.revshells.com/
 
        https://cyberchef.org/
        https://www.dcode.fr/
 
-<! -- https://medium.com/@mayank_prajapati/uncovering-vulnerabilities-within-the-wordpress-universe-763a74d82209 -->
+
   
 
 
