@@ -8,11 +8,10 @@ Resumen de comandos útiles de las diferentes utilidades
 # Pentesting
   Reconocimiento     
 
-       Resumen comandos https://tex2e.github.io/reverse-shell-generator
-
-  Reverse shell generate
+       https://tex2e.github.io/reverse-shell-generator
        https://www.revshells.com/
 
+  Detectar cifrado
        https://cyberchef.org/
        https://www.dcode.fr/
 
