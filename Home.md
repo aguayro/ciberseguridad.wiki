@@ -14,6 +14,7 @@
   <a href="https://urlscan.io">Url scan</a><br>
   <a href="https://dnsdumpster.com">Dns dumpster</a>
 
+
   ## Escaneo de red
   <ul>
    <li>Netdiscover</li> netdiscover -r 192.168.56.0/24
@@ -30,8 +31,8 @@ Working on:
   <a href="https://tex2e.github.io/reverse-shell-generator"></a>
 
   Detectar cifrado
-       https://cyberchef.org/
-       https://www.dcode.fr/
+  https://cyberchef.org/
+  https://www.dcode.fr/
 
 
   
