@@ -14,11 +14,15 @@
   <a href="https://urlscan.io">Url scan</a><br>
   <a href="https://dnsdumpster.com">Dns dumpster</a>
 
+  ## Escaneo de red
+  <ul>
+   <li>Netdiscover</li> 
+   <li>Arp-scan</li>
+ </ul>
 
 
 
-       https://tex2e.github.io/reverse-shell-generator
-       https://www.revshells.com/
+   <a href="https://tex2e.github.io/reverse-shell-generator"></a>
 
   Detectar cifrado
        https://cyberchef.org/
