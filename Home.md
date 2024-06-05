@@ -16,13 +16,14 @@
 
   ## Escaneo de red
   <ul>
-   <li>Netdiscover</li> 
-   <li>Arp-scan</li>
+   <li>Netdiscover</li> netdiscover -r 192.168.56.0/24
+   <li>Arp-scan</li>    arp-scan -l
  </ul>
 
 
 
-   <a href="https://tex2e.github.io/reverse-shell-generator"></a>
+Working on:
+  <a href="https://tex2e.github.io/reverse-shell-generator"></a>
 
   Detectar cifrado
        https://cyberchef.org/
