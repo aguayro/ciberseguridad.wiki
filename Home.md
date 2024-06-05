@@ -20,6 +20,10 @@
    <li>Arp-scan</li>    arp-scan -l
  </ul>
 
+  ## Vulnerabilidades
+  ## Enumeración
+  ## Hacking
+
 
 
 Working on:
