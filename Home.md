@@ -34,6 +34,9 @@ Working on:
   https://cyberchef.org/
   https://www.dcode.fr/
 
+Libre hacking 
+<a href="https://books.spartan-cybersec.com/cppj">Spartan cybersec</a>
+
 
   
 
