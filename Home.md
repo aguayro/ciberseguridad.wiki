@@ -3,29 +3,30 @@
 # Análisis Forense
   Análisis de memoria con volatility
 
+***
 # Pentesting
-  Fases del pentesting 
+   Fases del pentesting 
 
-  Interesante recurso sobre pentesting
-  <a href="https://github.com/Samsar4/Ethical-Hacking-Labs">Ehical hacking Lab</a>
+   Interesante recurso sobre pentesting
+   <a href="https://github.com/Samsar4/Ethical-Hacking-Labs">Ehical hacking Lab</a>
 
-De mi recopilación adjunto lo siguiente:
-## Reconocimiento  (OSINT)
+   De mi recopilación adjunto lo siguiente:
+1. Reconocimiento  (OSINT)
   <ul>
    <li><a href="https://urlscan.io">Url scan</a><br></li>
    <li><a href="https://dnsdumpster.com">Dns dumpster</a></li>
  </ul>
 
 
-## Escaneo de red
+2. Escaneo de red
   <ul>
      <li>Netdiscover</li> netdiscover -r 192.168.56.0/24
      <li>Arp-scan</li>    arp-scan -l
   </ul>
 
-## Vulnerabilidades
-## Enumeración
-## Hacking
+3. Vulnerabilidades
+4. Enumeración
+5. Hacking
 
 
 Working on:
@@ -40,6 +41,8 @@ Libre hacking
 
 
   
+
+
 
 
 
