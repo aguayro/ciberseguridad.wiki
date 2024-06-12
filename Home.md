@@ -15,16 +15,15 @@
   <a href="https://dnsdumpster.com">Dns dumpster</a>
 
 
-  ## Escaneo de red
-  <ul>
-   <li>Netdiscover</li> netdiscover -r 192.168.56.0/24
-   <li>Arp-scan</li>    arp-scan -l
- </ul>
+    ## Escaneo de red
+    <ul>
+     <li>Netdiscover</li> netdiscover -r 192.168.56.0/24
+     <li>Arp-scan</li>    arp-scan -l
+    </ul>
 
-  ## Vulnerabilidades
-  ## Enumeración
-  ## Hacking
-
+    ## Vulnerabilidades
+    ## Enumeración
+    ## Hacking
 
 
 Working on:
