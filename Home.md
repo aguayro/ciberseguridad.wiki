@@ -6,7 +6,7 @@
 # Pentesting
   Fases del pentesting 
 
-  Interesante web con recursos sobre pentesting
+  Interesante recurso sobre pentesting
   <a href="https://github.com/Samsar4/Ethical-Hacking-Labs">Ehical hacking Lab</a>
 
 De mi recopilación adjunto lo siguiente:
