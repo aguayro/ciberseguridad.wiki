@@ -9,21 +9,23 @@
   Interesante web con recursos sobre pentesting
   <a href="https://github.com/Samsar4/Ethical-Hacking-Labs">Ehical hacking Lab</a>
 
-  De mi recopilación adjunto lo siguiente:
-  ## Reconocimiento  (OSINT)
-  <a href="https://urlscan.io">Url scan</a><br>
-  <a href="https://dnsdumpster.com">Dns dumpster</a>
+De mi recopilación adjunto lo siguiente:
+## Reconocimiento  (OSINT)
+  <ul>
+   <li><a href="https://urlscan.io">Url scan</a><br></li>
+   <li><a href="https://dnsdumpster.com">Dns dumpster</a></li>
+ </ul>
 
 
-    ## Escaneo de red
-    <ul>
+## Escaneo de red
+  <ul>
      <li>Netdiscover</li> netdiscover -r 192.168.56.0/24
      <li>Arp-scan</li>    arp-scan -l
-    </ul>
+  </ul>
 
-    ## Vulnerabilidades
-    ## Enumeración
-    ## Hacking
+## Vulnerabilidades
+## Enumeración
+## Hacking
 
 
 Working on:
