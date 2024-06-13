@@ -12,17 +12,16 @@
 
    De mi recopilación adjunto lo siguiente:
 1. Reconocimiento  (OSINT)
-  <ul>
-   <li><a href="https://urlscan.io">Url scan</a><br></li>
-   <li><a href="https://dnsdumpster.com">Dns dumpster</a></li>
- </ul>
+
+   - URL Scan <a href="https://urlscan.io">Url scan</a>
+   - DNS Dumpster <a href="https://dnsdumpster.com">Dns dumpster</a>
+
 
 
 2. Escaneo de red
-  <ul>
-     <li>Netdiscover</li> netdiscover -r 192.168.56.0/24
-     <li>Arp-scan</li>    arp-scan -l
-  </ul>
+
+   -  Netdiscover Uso: netdiscover -r 192.168.56.0/24
+   -  Arp-scan    Uso: arp-scan -l
 
 3. Vulnerabilidades
 4. Enumeración
