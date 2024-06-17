@@ -36,7 +36,7 @@ Working on:
   https://cyberchef.org/
   https://www.dcode.fr/
 
-Libre hacking 
+Interesante web con recursos para pentesting 
 <a href="https://books.spartan-cybersec.com/cppj">Spartan cybersec</a>
 
 
