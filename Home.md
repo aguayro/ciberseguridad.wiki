@@ -12,19 +12,20 @@
 
    De mi recopilación adjunto lo siguiente:
 1. Reconocimiento  (OSINT)
-
    - URL Scan <a href="https://urlscan.io">Url scan</a>
    - DNS Dumpster <a href="https://dnsdumpster.com">Dns dumpster</a>
 
 
-
 2. Escaneo de red
-
-   -  Netdiscover Uso: netdiscover -r 192.168.56.0/24
-   -  Arp-scan    Uso: arp-scan -l
+   -  Netdiscover: netdiscover -r 192.168.56.0/24
+   -  Arp-scan: arp-scan -l
 
 3. Vulnerabilidades
 4. Enumeración
+
+   - Gobuster: gobuster dir -r -u http://192.168.56.111 -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
+   - Dirb: dirb http://192.168.56.111/admin /usr/share/seclists/Discovery/Web-Content/common.txt  
+
 5. Hacking
 
 
