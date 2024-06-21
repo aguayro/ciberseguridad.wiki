@@ -2,7 +2,10 @@
 
 # Análisis Forense
   - Análisis de memoria con volatility
-  - Análisis de malware con peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a>
+  - Análisis de malware en pdf
+     - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a>
+     - Pdfparser <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Parser</a>
+     - Pdfid <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf id</a>
 
 
 ***
