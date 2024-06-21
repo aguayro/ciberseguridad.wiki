@@ -13,6 +13,9 @@
   - Análisis imagen
      - Stegohide # steghide extract -sf secret.jpg -p passwordtext
 
+  - Análisis email
+     - EmlAnalyzer
+
 
 ***
 # Pentesting
