@@ -1,7 +1,9 @@
 **Guía de comandos y referencias en ciberseguridad  wiki**
 
 # Análisis Forense
-  Análisis de memoria con volatility
+  - Análisis de memoria con volatility
+  - Análisis de malware con peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a>
+
 
 ***
 # Pentesting
