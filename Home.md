@@ -51,6 +51,8 @@ Working on:
   https://cyberchef.org/
   https://www.dcode.fr/
 
+Laboratorios malware y tráfico de red <a href="https://lab.dynamite.ai/">Lab Dynamite</a>
+
 Interesante web con recursos para pentesting 
 <a href="https://books.spartan-cybersec.com/cppj">Spartan cybersec</a>
 
