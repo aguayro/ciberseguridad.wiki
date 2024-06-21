@@ -6,6 +6,7 @@
      - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a>
      - Pdfparser <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Parser</a>
      - Pdfid <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf id</a>
+     - Pdftools <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Tools</a> # pdftool.py iu sample.pdf 
 
 
 ***
