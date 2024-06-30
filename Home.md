@@ -67,6 +67,8 @@ Interesante web con recursos para pentesting
 
 https://book.hacktricks.xyz/linux-hardening/useful-linux-commands
 
+Recursos Linux Privilege Escalation <a href="https://book.hacktricks.xyz/linux-hardening/privilege-escalation">Linux escalation</a>
+
 
   
 
