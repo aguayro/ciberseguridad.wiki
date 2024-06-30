@@ -65,6 +65,8 @@ Laboratorios malware y tráfico de red <a href="https://lab.dynamite.ai/">Lab Dy
 Interesante web con recursos para pentesting 
 <a href="https://books.spartan-cybersec.com/cppj">Spartan cybersec</a>
 
+https://book.hacktricks.xyz/linux-hardening/useful-linux-commands
+
 
   
 
