@@ -8,7 +8,8 @@
      - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a> <br>peepdf -fil sample.pdf 
 
      - Pdfparser <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Parser</a><br>
-       pdf-parser.py -f sample.pdf 
+       pdf-parser.py -f sample.pdf
+       pdf-parser.py -o 5 -f sample.pdf 
 
      - Pdfid <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf id</a>
 
