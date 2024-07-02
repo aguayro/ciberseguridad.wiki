@@ -16,6 +16,15 @@
   - Análisis email
      - EmlAnalyzer
 
+  - Análisis binario
+     - ghidra
+     - Radare2 
+       r2 -d your_binary
+       Inside the r2 shell
+       aa
+       pdf @main
+       # To use the decompiler
+       r2dec your_binary
 
 ***
 # Pentesting
