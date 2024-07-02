@@ -23,7 +23,7 @@
        Inside the r2 shell
        aa
        pdf @main
-       # To use the decompiler
+       To use the decompiler
        r2dec your_binary
 
 ***
