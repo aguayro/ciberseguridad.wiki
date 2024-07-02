@@ -28,6 +28,7 @@
 1. Reconocimiento  (OSINT)
    - URL Scan <a href="https://urlscan.io">Url scan</a>
    - DNS Dumpster <a href="https://dnsdumpster.com">Dns dumpster</a>
+   - <a href="https://epieos.com">Epios</a>
 
 
 2. Escaneo de red
