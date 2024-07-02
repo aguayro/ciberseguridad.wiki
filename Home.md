@@ -4,6 +4,7 @@
   > Análisis de memoria con volatility
 
   > Análisis de malware en pdf
+
      - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a> <br>peepdf -fil sample.pdf 
 
      - Pdfparser <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Parser</a><br>
@@ -14,14 +15,22 @@
      - Pdftools <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Tools</a> <br> # pdftool.py iu sample.pdf 
 
   > Análisis imagen
-     - Stegohide # steghide extract -sf secret.jpg -p passwordtext
+     - Stegohide 
+       
+       steghide extract -sf secret.jpg -p passwordtext
 
   > Análisis email
      - EmlAnalyzer
 
+       EmlAnalyzer -i correo.eml
+       EmlAnalyzer --head -i correo.eml
+       EmlAnalyzer --extract-all -i correo.eml
+
   > Análisis binario
-     - ghidra
+     - Ghidra
+
      - Radare2 
+
        r2 -d your_binary
        Inside the r2 shell
        aa
