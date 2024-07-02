@@ -11,6 +11,7 @@
        pdf-parser.py -f sample.pdf
        pdf-parser.py -o 5 -f sample.pdf 
        pdf-parser.py -o 2 -w -f sample.pdf
+       pdf-parser -a classified_report.pdf 
 
      - Pdfid <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf id</a>
 
