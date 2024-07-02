@@ -1,22 +1,25 @@
-**Guía de comandos y referencias en ciberseguridad  wiki**
+## <span style="color: #3498db; font-size: 0.8em;"> Guía de comandos y referencias en ciberseguridad  wiki </span>
 
 # Análisis Forense
-  - Análisis de memoria con volatility
+  > Análisis de memoria con volatility
 
-  - Análisis de malware en pdf
-     - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a> <br># peepdf -fil sample.pdf 
+  > Análisis de malware en pdf
+     - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a> <br>peepdf -fil sample.pdf 
+
      - Pdfparser <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Parser</a><br>
-       # pdf-parser.py -f sample.pdf 
+       pdf-parser.py -f sample.pdf 
+
      - Pdfid <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf id</a>
+
      - Pdftools <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Tools</a> <br> # pdftool.py iu sample.pdf 
 
-  - Análisis imagen
+  > Análisis imagen
      - Stegohide # steghide extract -sf secret.jpg -p passwordtext
 
-  - Análisis email
+  > Análisis email
      - EmlAnalyzer
 
-  - Análisis binario
+  > Análisis binario
      - ghidra
      - Radare2 
        r2 -d your_binary
@@ -34,6 +37,7 @@
    <a href="https://github.com/Samsar4/Ethical-Hacking-Labs">Ehical hacking Lab</a>
 
    De mi recopilación adjunto lo siguiente:
+
 1. Reconocimiento  (OSINT)
    - URL Scan <a href="https://urlscan.io">Url scan</a>
    - DNS Dumpster <a href="https://dnsdumpster.com">Dns dumpster</a>
