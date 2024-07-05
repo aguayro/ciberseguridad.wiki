@@ -64,7 +64,8 @@
 # 4. Enumeración
    ## NetBios (Linux)
    - nmap -sV --script nbstat.nse IP
-   - smbclient -N -L \\\IP (Recursos share)
+   - smbclient -N -L \\\IP (Recursos en share)
+   - smbclient -N  \\\\IPs\\share
 
    ## NetBios (Windows)
    - net use
