@@ -57,16 +57,23 @@
 
 
 # 2. Escaneo de red
-   -  Netdiscover: netdiscover -r 192.168.56.0/24
+   -  Netdiscover: netdiscover -r IP/MASK
    -  Arp-scan: arp-scan -l
 
 # 3. Vulnerabilidades
 # 4. Enumeración
-   ## NetBios
-   - nmap -sV --script nbstat.nse 192.168.56.136
+   ## NetBios (Linux)
+   - nmap -sV --script nbstat.nse IP
+
+   ## NetBios (Windows)
+   - net use
+   - netstat -a ip / hostname
+
+   ## RPC and SMB Enumeration
+
    ## Web 
-   - Gobuster: gobuster dir -r -u http://192.168.56.111 -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
-   - Dirb: dirb http://192.168.56.111/admin /usr/share/seclists/Discovery/Web-Content/common.txt  
+   - Gobuster: gobuster dir -r -u http://IP -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
+   - Dirb: dirb http://IP/admin /usr/share/seclists/Discovery/Web-Content/common.txt  
    
 
 # 5. Hacking
