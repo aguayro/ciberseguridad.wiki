@@ -64,6 +64,11 @@
 # 4. Enumeración
    ## NetBios (Linux)
    - nmap -sV --script nbstat.nse IP
+   - nmap --script smb-enum* -p 445 ip
+   - map --script smb-vuln* -p 445 ip
+   - nmblookup -A ip
+   - enum4linux -a 192.168.56.136
+   - enum4linux-ng -A 192.168.56.136
    - smbclient -N -L \\\IP (recursos que se comparten)
    - smbclient -N  \\\IPs\\share (conexión recurso compartido)
    - crackmapexec smb ip
@@ -81,8 +86,6 @@
        msf> use auxiliary/scanner/dcerpc/hidden<br>
        msf> use auxiliary/scanner/dcerpc/management<br>
        msf> use auxiliary/scanner/dcerpc/tcp_dcerpc_auditor<br>
-
- 
 
    ## Web 
    - Gobuster: gobuster dir -r -u http://IP -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
