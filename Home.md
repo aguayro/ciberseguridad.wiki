@@ -76,6 +76,10 @@
    ## Web 
    - Gobuster: gobuster dir -r -u http://IP -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
    - Dirb: dirb http://IP/admin /usr/share/seclists/Discovery/Web-Content/common.txt  
+  
+   ## SQL
+   - Mysqlserver: mssqlclient.py hostname/sa:password@ip -port 49992
+
    
 
 # 5. Hacking
