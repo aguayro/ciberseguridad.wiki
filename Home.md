@@ -65,13 +65,14 @@
    ## NetBios (Linux)
    - nmap -sV --script nbstat.nse IP
    - smbclient -N -L \\\IP (recursos que se comparten)
-   - smbclient -N  \\\\IPs\\share (conexión recurso compartido)
+   - smbclient -N  \\\IPs\\share (conexión recurso compartido)
 
    ## NetBios (Windows)
    - net use
    - netstat -a ip / hostname
 
    ## RPC and SMB Enumeration
+   - crackmapexec smb ip
 
    ## Web 
    - Gobuster: gobuster dir -r -u http://IP -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
@@ -79,9 +80,7 @@
   
    ## SQL
    - Mysqlserver: mssqlclient.py hostname/sa:password@ip -port 49992
-
    
-
 # 5. Hacking
 # 6. Escalado privilegios
 
@@ -104,21 +103,13 @@ Comandos útiles:
 https://0xdf.gitlab.io/2022/05/31/setuid-rabbithole.html#testing-on-jail
 Recursos Linux Privilege Escalation <a href="https://book.hacktricks.xyz/linux-hardening/privilege-escalation">Linux escalation</a>
 
-***
-Working on:
-  <a href="https://tex2e.github.io/reverse-shell-generator"></a>
+- <a href="https://tex2e.github.io/reverse-shell-generator"></a>
 
-  Detectar cifrado
+-  Detectar cifrado
   https://cyberchef.org/
   https://www.dcode.fr/
 
-Laboratorios malware y tráfico de red <a href="https://lab.dynamite.ai/">Lab Dynamite</a>
-
-Interesante web con recursos para pentesting 
-<a href="https://books.spartan-cybersec.com/cppj">Spartan cybersec</a>
-https://book.hacktricks.xyz/linux-hardening/useful-linux-commands
-
-
+- Laboratorios malware y tráfico de red <a href="https://lab.dynamite.ai/">Lab Dynamite</a>
 
   
 
