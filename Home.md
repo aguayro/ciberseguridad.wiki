@@ -66,13 +66,23 @@
    - nmap -sV --script nbstat.nse IP
    - smbclient -N -L \\\IP (recursos que se comparten)
    - smbclient -N  \\\IPs\\share (conexión recurso compartido)
+   - crackmapexec smb ip
 
    ## NetBios (Windows)
    - net use
    - netstat -a ip / hostname
 
    ## RPC and SMB Enumeration
-   - crackmapexec smb ip
+   - nmap --script msrpc-enum -p 135 ip
+   - impacket-rpcdump -p 135 ip -debug 
+   - Metasploit: <br>
+       msfconsole<br>
+       msf> use auxiliary/scanner/dcerpc/endpoint_mapper<br>
+       msf> use auxiliary/scanner/dcerpc/hidden<br>
+       msf> use auxiliary/scanner/dcerpc/management<br>
+       msf> use auxiliary/scanner/dcerpc/tcp_dcerpc_auditor<br>
+
+ 
 
    ## Web 
    - Gobuster: gobuster dir -r -u http://IP -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
