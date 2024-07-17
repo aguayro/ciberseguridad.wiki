@@ -124,6 +124,8 @@ Recursos Linux Privilege Escalation <a href="https://book.hacktricks.xyz/linux-h
 
 - Laboratorios malware y tráfico de red <a href="https://lab.dynamite.ai/">Lab Dynamite</a>
 
+- HOWTO <a href="https://cheatsheet.haax.fr">[Offensive Security Cheatsheet]</a>
+
   
 
 
