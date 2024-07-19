@@ -51,6 +51,7 @@
    De mi recopilación adjunto lo siguiente:
 
 # 1. Reconocimiento  (OSINT)
+   - [web-check.xyz](https://web-check.xyz/)
    - URL Scan <a href="https://urlscan.io">Url scan</a>
    - DNS Dumpster <a href="https://dnsdumpster.com">Dns dumpster</a>
    - <a href="https://epieos.com">Epios</a>
