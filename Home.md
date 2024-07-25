@@ -94,6 +94,9 @@
   
    ## SQL
    - Impacket - Mysqlserver: mssqlclient.py hostname/sa:password@ip -port 49992
+
+   ## Directorio activo
+   - <a hrf="https://github.com/GhostPack/Certify">Certify</a>
    
 # 5. Hacking
 # 6. Escalado privilegios
