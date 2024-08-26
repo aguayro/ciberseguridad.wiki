@@ -34,15 +34,20 @@
       Plugins muy útil que nos permite obtener un listado de todos los ficheros y directorios que se ha accedido mostrando fecha de creación y último acceso.<br>
       $ volatility -f <memoria.mem> --profile=Win7SP1x64 shellbags
 
-    - Servicios de red que se están ejecutando.<br>
+    - Listado conexiones de red.<br>
       Existen varios plugins para realizar esta tarea, pero en función del sistema operativo y versión funcionará uno u otro.<br>
       $ volatility -f <memoria.mem> --profile=Win7SP1x64  sockscan <br>
       $ volatility -f <memoria.mem> --profile=Win7SP1x64  connscan <br>
       $ volatility -f <memoria.mem> --profile=Win7SP1x64  netscan <br>
 
-    - Variables de entorno <br>
+    - Comandos que se han ejecutado<br>
+      Variables de entorno<br>
       Plugin muy útil que muestra las variables de entorno asociadas a un proceso o de todos los procesos.
-      $ volatility -f victim.raw -p 2464 --profile=Win7SP1x64 envars
+      $ volatility -f <memoria.mem> -p <pid> --profile=Win7SP1x64 envars
+
+      $ volatility -f <memoria.mem> --profile=MyProfile cmdline
+      $ volatility -f <memoria.mem> --profile=MyProfile consoles
+      $ volatility -f <memoria.mem> --profile=MyProfile cmdscan
 
 ***
 
