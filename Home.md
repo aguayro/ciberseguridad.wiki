@@ -5,12 +5,43 @@
     - Obtener info de sistema operativo y versión.<br>Comando indispensable con el que averiguaremos el sistema operativo de la imagen y su verión.<br>
       $ volatility -f <memoria.mem> imageinfo
 
-    - Mostrar los procesos que hay corriendo en el sistema en el momento de la captura de la pantalla<br>
+    - Mostrar los procesos que hay corriendo en el sistema en el momento de la captura de la pantalla.<br>
       $ volatility -f <memoria.mem> --profile=Win7SP1x64 pslist
       <br>
-      Otro comando interesante es ver los procesos<br>
+      Otro comando interesante es ver los procesos.<br>
       $ volatility -f <memoria.mem> --profile=Win7SP1x64 pstree<br>
-      Hay que prestar atención es buscar procesos que no tienen proceso padre, o sea que no haya un proceso padre asociado a un proceso hijo. Es un tanto sospechoso que un proceso hijo se haya lanzado sin tener ningún origen (ppid)
+      Hay que prestar atención es buscar procesos que no tienen proceso padre, o sea que no haya un proceso padre asociado a un proceso hijo. Es un tanto sospechoso que un proceso hijo se haya lanzado sin tener ningún origen (ppid).
+
+    - Mostrar procesos ocultos<br>
+      Plugin muy útil que nos identifica si un proceso se está ejecutando de forma oculta, hay que prestar atención pslist y psscan, ambos deben estar en True. Si algunos de ellos está en false, es cuestión de hacer un volcado del proceso tanto del propio fichero como del acceso de la memoria del proceso.
+      $ volatility -f <memoria.mem> --profile=Win7SP1x64 psxview -R
+
+    - Volcado del proceso<br>
+      $ volatility -f <memoria.mem> -p 1860 --profile=Win7SP1x64 procdump --dump-dir ./ 
+
+    - Volcado memoria<br>
+      $ volatility -f <memoria.mem> -p 1860 --profile=Win7SP1x64 memdump --dump-dir ./ 
+    Estos dos comando son muy interesantes realizar búsquedad de cadenas de texto con el comando strings para buscar patrones de direcciones ip o url.<br>
+     strings <pid.dmp> | grep '\<www\....\>'
+
+    - Verificar malware sobre un proceso<br>
+      $ volatility -f victim.raw --profile=Win7SP1x64 malfind
+
+
+
+
+    - Ficheros fichero y directorios que se han accedido<br>.
+      Plugins muy útil que nos permite obtener un listado de todos los ficheros y directorios que se ha accedido mostrando fecha de creación y último acceso.<br>
+      $ volatility -f <memoria.mem> --profile=Win7SP1x64 shellbags
+
+    - Servicios de red que se están ejecutando.<br>
+      Existen varios plugins para realizar esta tarea, pero en función del sistema operativo y versión funcionará uno u otro.<br>
+      $ volatility -f <memoria.mem> --profile=Win7SP1x64  sockscan <br>
+      $ volatility -f <memoria.mem> --profile=Win7SP1x64  connscan <br>
+      $ volatility -f <memoria.mem> --profile=Win7SP1x64  netscan <br>
+
+    - 
+
 
 
   > Análisis de malware en pdf
