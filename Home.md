@@ -22,13 +22,13 @@
     - Volcado memoria<br>
       $ volatility -f <memoria.mem> -p 1860 --profile=Win7SP1x64 memdump --dump-dir ./ 
     Estos dos comando son muy interesantes realizar búsquedad de cadenas de texto con el comando strings para buscar patrones de direcciones ip o url.<br>
-     strings <pid.dmp> | grep '\<www\....\>'
+     Busco patrones de direcciones url<br>
+     strings <pid.dmp> | grep '\<www\....\>'<br>
+     Busco patrones de direcciones ip validas<br>
+     strings 1820.dmp | grep -xE '((25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\.){3}(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])'
 
     - Verificar malware sobre un proceso<br>
       $ volatility -f victim.raw --profile=Win7SP1x64 malfind
-
-
-
 
     - Ficheros fichero y directorios que se han accedido<br>.
       Plugins muy útil que nos permite obtener un listado de todos los ficheros y directorios que se ha accedido mostrando fecha de creación y último acceso.<br>
@@ -40,8 +40,11 @@
       $ volatility -f <memoria.mem> --profile=Win7SP1x64  connscan <br>
       $ volatility -f <memoria.mem> --profile=Win7SP1x64  netscan <br>
 
-    - 
+    - Variables de entorno <br>
+      Plugin muy útil que muestra las variables de entorno asociadas a un proceso o de todos los procesos.
+      $ volatility -f victim.raw -p 2464 --profile=Win7SP1x64 envars
 
+***
 
 
   > Análisis de malware en pdf
