@@ -1,7 +1,17 @@
 ## <span style="color: #3498db; font-size: 0.8em;"> Guía de comandos y referencias en ciberseguridad  wiki </span>
 
 # Análisis Forense
-  > Análisis de memoria con volatility
+  > Análisis de memoria con volatility v2.0<p>
+    - Obtener info de sistema operativo y versión.<br>Comando indispensable con el que averiguaremos el sistema operativo de la imagen y su verión.<br>
+      $ volatility -f <memoria.mem> imageinfo
+
+    - Mostrar los procesos que hay corriendo en el sistema en el momento de la captura de la pantalla<br>
+      $ volatility -f <memoria.mem> --profile=Win7SP1x64 pslist
+      <br>
+      Otro comando interesante es ver los procesos<br>
+      $ volatility -f <memoria.mem> --profile=Win7SP1x64 pstree<br>
+      Hay que prestar atención es buscar procesos que no tienen proceso padre, o sea que no haya un proceso padre asociado a un proceso hijo. Es un tanto sospechoso que un proceso hijo se haya lanzado sin tener ningún origen (ppid)
+
 
   > Análisis de malware en pdf
 
