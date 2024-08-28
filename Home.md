@@ -11,13 +11,14 @@
 
     - Mostrar los procesos que hay corriendo en el sistema en el momento de la captura de la pantalla.<br>
       $ volatility -f <memoria.mem> --profile=Win7SP1x64 pslist
-      <br>
-      Otro comando interesante es ver los procesos.<br>
+      $ volatility -f <memoria.mem> --profile=Win7SP1x64 psscan
+      <br>Interesante ver si hay procesos que se encuentran en la salida del psscan pero no en pslist, esto puede ser debido a que el proceso se ha quedado en memoria aunque ya se haya termnado o bien está oculto a propósito. Para lo cual usaremos el plugin psxview.
+
       $ volatility -f <memoria.mem> --profile=Win7SP1x64 pstree<br>
       Hay que prestar atención es buscar procesos que no tienen proceso padre, o sea que no haya un proceso padre asociado a un proceso hijo. Es un tanto sospechoso que un proceso hijo se haya lanzado sin tener ningún origen (ppid).
 
     - Mostrar procesos ocultos<br>
-      Plugin muy útil que nos identifica si un proceso se está ejecutando de forma oculta, hay que prestar atención pslist y psscan, ambos deben estar en True. Si algunos de ellos está en false, es cuestión de hacer un volcado del proceso tanto del propio fichero como del acceso de la memoria del proceso.
+      Plugin muy útil que nos identifica si un proceso se está ejecutando de forma oculta, hay que prestar atención pslist y psscan, ambos deben estar en True. Si algunos de ellos está en false, es cuestión de estudiar dicho proceso.
       $ volatility -f <memoria.mem> --profile=Win7SP1x64 psxview -R
 
     - Volcado del proceso<br>
