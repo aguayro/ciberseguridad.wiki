@@ -1,6 +1,10 @@
 ## <span style="color: #3498db; font-size: 0.8em;"> Guía de comandos y referencias en ciberseguridad  wiki </span>
 
 # Análisis Forense
+  > Crear imagenes
+    - d33dd<br>
+      # dc3dd if=/dev/sda of=/home/kali/imagen.img log=/home/kali/imagen.txt
+
   > Análisis de memoria con volatility v2.0<p>
     - Obtener info de sistema operativo y versión.<br>Comando indispensable con el que averiguaremos el sistema operativo de la imagen y su verión.<br>
       $ volatility -f <memoria.mem> imageinfo
