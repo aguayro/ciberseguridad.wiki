@@ -54,9 +54,13 @@
       $ volatility -f <memoria.mem> --profile=MyProfile consoles
       $ volatility -f <memoria.mem> --profile=MyProfile cmdscan
 
+     - Volcado de ficheros en la memoria
+      $ volatility -f win7-malware.raw --profile=Win7SP1x64 filescan 
+
+     - Volvado de proceso con dirección offset
+      $ volatility -f win7-malware.raw dumpfiles -Q 0x000000011e3203b0 -n -D ./  
+
 ***
-
-
   > Análisis de malware en pdf
 
      - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a> <br>peepdf -fil sample.pdf 
