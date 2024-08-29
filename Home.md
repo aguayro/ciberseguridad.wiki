@@ -1,9 +1,16 @@
 ## <span style="color: #3498db; font-size: 0.8em;"> Guía de comandos y referencias en ciberseguridad  wiki </span>
 
 # Análisis Forense
-  > Crear imagenes
+  > Crear imágenes
     - d33dd<br>
-      # dc3dd if=/dev/sda of=/home/kali/imagen.img log=/home/kali/imagen.txt
+      $ dc3dd if=/dev/sda of=/home/kali/imagen.img log=/home/kali/imagen.txt
+
+  > Estudio del registro de windows
+    - HKEY_CURRENT_USER Configuración del usuario que se ha logueado en el sistema.<br>
+    - HKEY_USERS Listado de usuarios con perfil en el sistema.<br>
+    - HKEY_LOCAL_MACHINE Configuracion para cualquier usuario del sistema.<br>
+    - HKEY_CLASSES_ROOT Es una subclave de HKEY_LOCAL_MACHINE\Software.<br>
+    - HKEY_CURRENT_CONFIG Configuración del hardware al iniciar el sistema.<br>
 
   > Análisis de memoria con volatility v2.0<p>
     - Obtener info de sistema operativo y versión.<br>Comando indispensable con el que averiguaremos el sistema operativo de la imagen y su verión.<br>
