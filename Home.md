@@ -45,16 +45,16 @@
       $ volatility -f <memoria.mem> --profile=Win7SP1x64  connscan <br>
       $ volatility -f <memoria.mem> --profile=Win7SP1x64  netscan <br>
 
-    - Comandos que se han ejecutado<br>
-      Variables de entorno<br>
+    - Variables de entorno<br>
       Plugin muy útil que muestra las variables de entorno asociadas a un proceso o de todos los procesos.
       $ volatility -f <memoria.mem> -p <pid> --profile=Win7SP1x64 envars
 
+     - Comandos que se han ejecutado<br>
       $ volatility -f <memoria.mem> --profile=MyProfile cmdline
       $ volatility -f <memoria.mem> --profile=MyProfile consoles
       $ volatility -f <memoria.mem> --profile=MyProfile cmdscan
 
-     - Volcado de ficheros en la memoria
+     - Volcado de ficheros del equipo en memoria
       $ volatility -f win7-malware.raw --profile=Win7SP1x64 filescan 
 
      - Volvado de proceso con dirección offset
