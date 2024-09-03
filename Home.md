@@ -165,6 +165,8 @@
    
 # 5. Hacking
 # 6. Escalado privilegios
+   ## Sudo - Shell Escape Sequences
+   - <a href="https://gtfobins.github.io/">Gtfontbins</a>
 
  
 
