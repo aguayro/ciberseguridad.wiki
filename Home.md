@@ -167,9 +167,29 @@
 # 6. Escalado privilegios
    ## Sudo - Shell Escape Sequences
    - <a href="https://gtfobins.github.io/">Gtfontbins</a>
+   
+   ## SUID / SGID Executables - Known Exploits
+   Buscamos fiheros que tengan permidos especiales y sobre buscamos vulnerabilidades en exploit-db y github
+   - find / -type f -a \( -perm -u+s -o -perm -g+s \) -exec ls -l {} \; 2> /dev/null
 
- 
+   ## SUID / SGID Executables - Shared Object Injection
+   Aprovechamos vulnerabilidades en la carga de objetos al arrancar el programa.
+   - strace /usr/local/bin/suid-so 2>&1 | grep -iE "open|access|no such file"<br>
+   La idea es crear un reverse shell en alguna libreria que requiera y que no se encuentre o bien se renombre.
 
+  ## SUID / SGID Executables - Abusing Shell Features (#1)
+  ## SUID / SGID Executables - Abusing Shell Features (#2)
+  - Sólo funciona con versiones de bash anterior a 4.4. El fallo está en la definición PS4
+
+  ## Passwords & Keys - SSH Keys
+
+
+  Explicación de la escalación de privilegios con ejemplos:<br>
+  <a href="https://livey.medium.com/day-54-linux-privesc-walkthrough-tryhackme-e4e3212ccf0e">/
+
+***
+# Reverse shell
+- msfvenom -p linux/x86/exec CMD="/bin/bash -p" -f elf -o /tmp/shell.elf 
 - <a href="https://tex2e.github.io/reverse-shell-generator">Reserver shell</a>
 - <a href="https://github.com/aitorseguramateos/Reverse-shell-generator">Reverse shell script</a>
 
