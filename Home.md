@@ -68,6 +68,47 @@
       $ volatility -f win7-malware.raw dumpfiles -Q 0x000000011e3203b0 -n -D ./  
 
 ***
+  > Criptografía
+    Sistema de cifrado y descifrado simétrico (AES, 3DES).<br>
+    - GPG
+      gpg --output original_message.txt --decrypt message.gpg
+    - OpenSSL
+      Encriptar mensaje: openssl aes-256-cbc -e -in message.txt -out encrypted_message<br>
+      Desencriptar mensaje: openssl aes-256-cbc -d -in encrypted_message -out original_message.txt<br>
+
+     Sistema de cifrado y descifrado asimétrico.<br>
+    - Openssl
+      Crear clave privada del certificado<br>
+      $ openssl genrsa -out private-key.pem 2048<br>
+
+      Exportar la clave publica<br>
+      $ openssl rsa -in private-key.pem -pubout -out publi-key.pem
+     
+      Encriptar mensaje con clave privada<br>
+      $ openssl pkeyutl -encrypt -in plaintext.txt -out ciphertext -inkey public-key.pem -pubin
+
+      Desencriptar mensaje con clave pública<br>
+      $ openssl pkeyutl -decrypt -in ciphertext -inkey private-key.pem -out decrypted.txt
+   
+     - Diffie-Hellman Key Exchange
+      Crear clave privada del certificado<br>
+      $ openssl dhparam -out private-key.pem 2048
+     
+      Ver el tamaño y otros datos del certificado<br>
+      $ openssl dhparam -in dhparams.pem -text -noout
+
+     - Hash
+     $ sha256 fichero<br>
+
+     Calculo HMAC<br>
+     $ hmac256 3RfDFz82 fichero<br>
+
+     - PKI and SSL/TLS
+     Usa intercambio de claves como Diffie-Hellman, posibles ataques MITM.<br>
+     Crear certificado autofirmado por 365 días<br>
+     $ openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -sha256 -days 365
+  
+
   > Análisis de malware en pdf
 
      - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a> <br>peepdf -fil sample.pdf 
@@ -84,7 +125,7 @@
 
   > Análisis imagen
      - Stegohide 
-       
+    
        steghide extract -sf secret.jpg -p passwordtext
 
   > Análisis email
