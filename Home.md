@@ -162,12 +162,15 @@
    - DNS Dumpster <a href="https://dnsdumpster.com">Dns dumpster</a>
    - <a href="https://epieos.com">Epios</a>
 
-
 # 2. Escaneo de red
    -  Netdiscover: netdiscover -r IP/MASK
    -  Arp-scan: arp-scan -l
+   -  Nmap: 
 
 # 3. Vulnerabilidades
+   - Metasploit
+   - Nikto
+
 # 4. Enumeración
    ## NetBios (Linux)
    - nmap -sV --script nbstat.nse IP
@@ -197,12 +200,20 @@
    ## Web 
    - Gobuster: gobuster dir -r -u http://IP -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
    - Dirb: dirb http://IP/admin /usr/share/seclists/Discovery/Web-Content/common.txt  
+   - Burpsuite
+   - OWASP ZAP
   
    ## SQL
    - Impacket - Mysqlserver: mssqlclient.py hostname/sa:password@ip -port 49992
 
    ## Directorio activo
    - <a hrf="https://github.com/GhostPack/Certify">Certify</a>
+
+   ## Fuerza bruta
+   - Hydra
+     hydra -l user -P rockyou.txt http-post-form “/login:username=^USER^&password=^PASS^:incorrect” -V <br>
+     hydra -l molly -P wordlists/rockyou.txt -t 4 10.10.231.110 ssh <br>
+
    
 # 5. Hacking
 # 6. Escalado privilegios
