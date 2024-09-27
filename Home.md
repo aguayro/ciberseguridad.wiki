@@ -15,20 +15,21 @@
   > Comandos útiles Linux
     - find / -user bob -cmin -1 2>/dev/null <br>
     - find / -user www-data -type f 2>/dev/null <br>
-    - find / -user bob -cmin -1 2>/dev/null
-    - find / -type f -executable 2>/dev/null
-    - find / -perm -u=s -type f 2>/dev/null Muestra fichero con SetUID activo
-    - find / -type f -a \( -perm -u+s -o -perm -g+s \) -exec ls -l {} \; 2> /dev/null
-    - chkrootkit
-    - String
-    - Debsum  -e -s (Sólo debian) comprueba integridad del ficheros
-    - cat /etc/passwd | cut -d: -f1,3 | grep ':0$'
+    - find / -user bob -cmin -1 2>/dev/null<br>
+    - find / -type f -executable 2>/dev/null<br>
+    - find / -type f -perm -u=s 2>/dev/null Muestra fichero con SetUID activo<br>
+    - find / -type f -a \( -perm -u+s -o -perm -g+s \) -exec ls -l {} \; 2> /dev/null<br>
+    - chkrootkit<br>
+    - String<br>
+    - Debsum  -e -s (Sólo debian) comprueba integridad del ficheros<br>
+    - cat /etc/passwd | cut -d: -f1,3 | grep ':0$'<br>
     - stat Muestra información del inode, fecha de creación, acceso y modificación del fichero.<br>
     - getent group 46 Muestra e nombre del grupo con id 46, tambíen permite con el nombre del grupo.<br>
 
   > Rooktit chequeo
-   - RKHunter
-   - chkrootkit -c -sk
+   - RKHunter<br>
+   - chkrootkit -c -sk<br>
+
   > Análisis de memoria con volatility v2.0<p>
     - Obtener info de sistema operativo y versión.<br>Comando indispensable con el que averiguaremos el sistema operativo de la imagen y su verión.<br>
       $ volatility -f <memoria.mem> imageinfo
@@ -124,7 +125,20 @@
      Usa intercambio de claves como Diffie-Hellman, posibles ataques MITM.<br>
      Crear certificado autofirmado por 365 días<br>
      $ openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -sha256 -days 365
-  
+
+  > Tráfico de red  
+    - Capinfo Muestra informacion de la captura del tráfico de red.
+    - Tshark 
+       tshark -r capture.pcap -V <br>
+       tshark -r wifi_capture.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>
+
+  > Aplicación Java
+    - jar -xvf fichero.jar Extraigo el código de java
+    - javap -c clase.class Muestro el contenido 
+    - https://www.decompiler.com/
+    - Jd-gui
+
+
 
   > Análisis de malware en pdf
 
