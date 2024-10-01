@@ -160,8 +160,8 @@
 
   > Análisis imagen
      - Stegohide info fichero.jpg<br>
-     - Stegohide extract -sf fichero.jpg -p passwordtext<br>
-     - exiftool 
+     - steghide extract -sf my_computer.jpg -p  486635813 -xf test.txt<br>
+     - exiftool fichero.jpg <br>
 
   > Análisis email
      - EmlAnalyzer
