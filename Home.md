@@ -29,6 +29,13 @@
   > Rooktit chequeo
    - RKHunter<br>
    - chkrootkit -c -sk<br>
+ 
+  > Ingeniera inversa
+   - Ghira
+   - Objdump -a fichero Información genérica sobre la cabecera de en que lenguaje está desarrollado<br>
+   - Objdump -d fichero Desensamblar el código<br>
+   - Objdump -s fichero Muestra contenido de las secciones en formato hexadecimal y ASCII<br>
+   - Readelf -a fichero_elf Muestra información sobre fichero elf.<br>
 
   > Análisis de memoria con volatility v2.0<p>
     - Obtener info de sistema operativo y versión.<br>Comando indispensable con el que averiguaremos el sistema operativo de la imagen y su verión.<br>
