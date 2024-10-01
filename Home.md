@@ -145,10 +145,7 @@
     - https://www.decompiler.com/
     - Jd-gui
 
-
-
   > Análisis de malware en pdf
-
      - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a> <br>peepdf -fil sample.pdf 
 
      - Pdfparser <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Parser</a><br>
@@ -162,9 +159,9 @@
      - Pdftools <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Tools</a> <br> # pdftool.py iu sample.pdf 
 
   > Análisis imagen
-     - Stegohide 
-    
-       steghide extract -sf secret.jpg -p passwordtext
+     - Stegohide info fichero.jpg<br>
+     - Stegohide extract -sf fichero.jpg -p passwordtext<br>
+     - exiftool 
 
   > Análisis email
      - EmlAnalyzer
