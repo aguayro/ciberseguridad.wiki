@@ -38,7 +38,8 @@
    - Readelf -a fichero_elf Muestra información sobre fichero elf.<br>
 
   > Análisis de memoria con volatility v2.0<p>
-    - Obtener info de sistema operativo y versión.<br>Comando indispensable con el que averiguaremos el sistema operativo de la imagen y su verión.<br>
+    - Obtener info de sistema operativo y versión.<br>
+      Comando indispensable con el que averiguaremos el sistema operativo de la imagen y su verión.<br>
       $ volatility -f <memoria.mem> imageinfo
 
     - Mostrar los procesos que hay corriendo en el sistema en el momento de la captura de la pantalla.<br>
@@ -158,10 +159,20 @@
 
      - Pdftools <a href="https://blog.didierstevens.com/programs/pdf-tools/">Pdf Tools</a> <br> # pdftool.py iu sample.pdf 
 
-  > Análisis imagen
-     - Stegohide info fichero.jpg<br>
+  > Análisis imagen (Steganografia)
+     Existe multitud de herramientas en local y online sobre este tema, dejo un enlace con un resumen.
+     <a href="https://0xrick.github.io/lists/stego/">Stego list app & url</a>
+
+    Algunos comando útiles que me han servidor:
+     - stegohide info fichero.jpg<br>
      - steghide extract -sf my_computer.jpg -p  486635813 -xf test.txt<br>
-     - exiftool fichero.jpg <br>
+     - exiftool fichero.jpg : Información de cabecera<br> 
+     - exiv2 fichero.png : Informaciómn de cabecera<br> 
+     - foremost -i fichero.png<br>
+     - binwalk -e fichero.jpg : Extrae informacion y adjuntos de una imagen<br>
+     - Zsteg -a fichero.png : Detecta LSB en fichero png y bmp<br>
+     - stegcracker fichero.jpg
+
 
   > Análisis email
      - EmlAnalyzer
