@@ -31,11 +31,24 @@
    - chkrootkit -c -sk<br>
  
   > Ingeniera inversa
-   - Ghira
-   - Objdump -a fichero Información genérica sobre la cabecera de en que lenguaje está desarrollado<br>
-   - Objdump -d fichero Desensamblar el código<br>
-   - Objdump -s fichero Muestra contenido de las secciones en formato hexadecimal y ASCII<br>
-   - Readelf -a fichero_elf Muestra información sobre fichero elf.<br>
+   - Objdump -a fichero : Información genérica sobre la cabecera de en que lenguaje está desarrollado<br>
+   - Objdump -d fichero : Desensamblar el código<br>
+   - Objdump -s fichero : Muestra contenido de las secciones en formato hexadecimal y ASCII<br>
+   - Readelf -a fichero_elf : Muestra información sobre fichero elf.<br>
+   - Nm 
+   - Strace -f /bin/ls : Llamadas al sistema desde el programa<br> 
+   - Readelf -h /bin/ls : Muestra información sobre el fichero ELF<br>
+   - Gdb -d fichero : Debugger paso a paso<br>
+   - Radare2 : Debugger<br>
+       r2 -d your_binary<br>
+       Inside the r2 shell<br>
+       aa<br>
+       pdf @main<br>
+
+       To use the decompiler<br>
+       r2dec your_binary<br>
+
+   - Ghira : Desemblador en java<br>
 
   > Análisis de memoria con volatility v2.0<p>
     - Obtener info de sistema operativo y versión.<br>
@@ -180,11 +193,6 @@
        EmlAnalyzer -i correo.eml
        EmlAnalyzer --head -i correo.eml
        EmlAnalyzer --extract-all -i correo.eml
-
-  > Análisis binario
-     - Ghidra
-
-     - Radare2 
 
        r2 -d your_binary
        Inside the r2 shell
