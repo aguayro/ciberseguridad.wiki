@@ -150,10 +150,11 @@
      $ openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -sha256 -days 365
 
   > Tráfico de red  
-    - Capinfo Muestra informacion de la captura del tráfico de red.
+    - Capinfo Muestra informacion de la captura del tráfico de red.<br>
     - Tshark 
-       tshark -r capture.pcap -V <br>
-       tshark -r wifi_capture.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>
+       tshark -nr capture.pcap -V <br>
+       tshark -nr capture.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
+       tshark -nr capture.pcap --export-objects smb,tmpfolder<br>
 
   > Aplicación Java
     - jar -xvf fichero.jar Extraigo el código de java
@@ -179,15 +180,14 @@
      <a href="https://0xrick.github.io/lists/stego/">Stego list app & url</a>
 
     Algunos comando útiles que me han servidor:
-     - stegohide info fichero.jpg<br>
+     - steghide info fichero.jpg<br>
      - steghide extract -sf my_computer.jpg -p  486635813 -xf test.txt<br>
      - exiftool fichero.jpg : Información de cabecera<br> 
-     - exiv2 fichero.png : Informaciómn de cabecera<br> 
+     - exiv2 fichero.png : Información de cabecera<br> 
      - foremost -i fichero.png<br>
      - binwalk -e fichero.jpg : Extrae informacion y adjuntos de una imagen<br>
      - Zsteg -a fichero.png : Detecta LSB en fichero png y bmp<br>
      - stegcracker fichero.jpg
-
 
   > Análisis email
      - EmlAnalyzer
