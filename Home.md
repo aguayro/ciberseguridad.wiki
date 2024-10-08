@@ -35,8 +35,10 @@
    - Objdump -d fichero : Desensamblar el código<br>
    - Objdump -s fichero : Muestra contenido de las secciones en formato hexadecimal y ASCII<br>
    - Readelf -a fichero_elf : Muestra información sobre fichero elf.<br>
-   - Nm 
+   - nm --format sysv simple  : Muestra simbolos, seccion y valor.<br>
    - Strace -f /bin/ls : Llamadas al sistema desde el programa<br> 
+   - Binary Analysis platform BAP : Plataforma de reverse engineering
+   - Cutter : Plataforma de reverse engineering (muy interesante)
    - Readelf -h /bin/ls : Muestra información sobre el fichero ELF<br>
    - Gdb -d fichero : Debugger paso a paso<br>
    - Radare2 : Debugger<br>
