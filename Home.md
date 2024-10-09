@@ -34,23 +34,32 @@
    - Objdump -a fichero : Información genérica sobre la cabecera de en que lenguaje está desarrollado<br>
    - Objdump -d fichero : Desensamblar el código<br>
    - Objdump -s fichero : Muestra contenido de las secciones en formato hexadecimal y ASCII<br>
+
+   - rabin2 -z fichero : Muestra strings del fichero binario <br>
+   - rabin2 -I fichero : Muestra resumen del fichero binario <br>
+
    - Readelf -a fichero_elf : Muestra información sobre fichero elf.<br>
    - nm --format sysv simple  : Muestra simbolos, seccion y valor.<br>
+
    - Strace -f /bin/ls : Llamadas al sistema desde el programa<br> 
-   - Binary Analysis platform BAP : Plataforma de reverse engineering
-   - Cutter : Plataforma de reverse engineering (muy interesante)
    - Readelf -h /bin/ls : Muestra información sobre el fichero ELF<br>
    - Gdb -d fichero : Debugger paso a paso<br>
+
+   - Cutter : Plataforma de reverse engineering (muy interesante)
+   - Binary Analysis platform BAP : Plataforma de reverse engineering
+   - Ghira : Desemblador en java<br>
    - Radare2 : Debugger<br>
        r2 -d your_binary<br>
        Inside the r2 shell<br>
-       aa<br>
-       pdf @main<br>
-
+       aaa<br>
+       iz : Muestra string de la sección data<br>
+       izz : Muestra string de todas las secciones<br>
+       axt @@ str.* : Muestra donde se usan las string<br>
+       s main<br> pdf<br> : Muestro la función principal
+       s 0x1111 px 16<br> : Muestro contenido de la dirección 0x1111
        To use the decompiler<br>
        r2dec your_binary<br>
 
-   - Ghira : Desemblador en java<br>
 
   > Análisis de memoria con volatility v2.0<p>
     - Obtener info de sistema operativo y versión.<br>
@@ -191,7 +200,6 @@
 
   > Análisis email
      - EmlAnalyzer
-
        EmlAnalyzer -i correo.eml
        EmlAnalyzer --head -i correo.eml
        EmlAnalyzer --extract-all -i correo.eml
@@ -308,6 +316,8 @@
 - Laboratorios malware y tráfico de red <a href="https://lab.dynamite.ai/">Lab Dynamite</a>
 
 - HOWTO <a href="https://cheatsheet.haax.fr">[Offensive Security Cheatsheet]</a>
+
+- <a href="https://docs.pwntools.com/en/stable/intro.html">PWntools</a>
 
   
 
