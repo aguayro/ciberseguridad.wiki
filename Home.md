@@ -30,24 +30,24 @@
    - RKHunter<br>
    - chkrootkit -c -sk<br>
  
-  > Ingeniera inversa
+  > Ingeniera inversa (Linux)
    - Objdump -a fichero : Información genérica sobre la cabecera de en que lenguaje está desarrollado<br>
    - Objdump -d fichero : Desensamblar el código<br>
    - Objdump -s fichero : Muestra contenido de las secciones en formato hexadecimal y ASCII<br>
 
-   - rabin2 -z fichero : Muestra strings del fichero binario <br>
-   - rabin2 -I fichero : Muestra resumen del fichero binario <br>
-
    - Readelf -a fichero_elf : Muestra información sobre fichero elf.<br>
    - nm --format sysv simple  : Muestra simbolos, seccion y valor.<br>
 
-   - Strace -f /bin/ls : Llamadas al sistema desde el programa<br> 
+   - Strace -f /bin/ls : Muestra las llamdas del programa<br> 
+
    - Readelf -h /bin/ls : Muestra información sobre el fichero ELF<br>
+
    - Gdb -d fichero : Debugger paso a paso<br>
 
    - Cutter : Plataforma de reverse engineering (muy interesante)
+
    - Binary Analysis platform BAP : Plataforma de reverse engineering
-   - Ghira : Desemblador en java<br>
+
    - Radare2 : Debugger<br>
        r2 -d your_binary<br>
        Inside the r2 shell<br>
@@ -57,9 +57,21 @@
        axt @@ str.* : Muestra donde se usan las string<br>
        s main<br> pdf<br> : Muestro la función principal
        s 0x1111 px 16<br> : Muestro contenido de la dirección 0x1111
+      
        To use the decompiler<br>
        r2dec your_binary<br>
+       rabin2 -z fichero : Muestra strings del fichero binario <br>
+       rabin2 -I fichero : Muestra resumen del fichero binario <br>
 
+   - Ghira : Desemblador en java<br>
+
+  > Ingeniera inversa (Windows)
+   - IDAfree : Desemsamplador
+ 
+   - Peutils
+      Peid : Identificado si hay ofuscación del binario<br>
+      Peexplorer : Busca string en el binario<br>
+      
 
   > Análisis de memoria con volatility v2.0<p>
     - Obtener info de sistema operativo y versión.<br>
