@@ -176,6 +176,11 @@
        tshark -nr capture.pcap -V <br>
        tshark -nr capture.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
        tshark -nr capture.pcap --export-objects smb,tmpfolder<br>
+       tshark -nr capture.pcap -Y "dns && dns.qry.name contains 'API'" : Muestra las peticiones dns que contenga la palabra API <br>
+       tshark -nr capture.pcap -Y "frame contains 'MAIL FROM'" : Muestra el trafico que contenga trafico de red smtp<br>
+       tshark -nr capture.pcap -Y "tcp" -T fields -e tcp.payload : Muestra el trafico tcp-data en hexadecimal<br>
+       tshark -nr wannacry_traffic.pcap -Y "ftp-data" -T fields -e tcp.payload | xxd -p -r : Mismo anterior pero convertiendo la salida a ascii<br>
+       tshark -nr capture.pcap -Y "ftp-data" -x : Muestra el trafico en formato hex y ascii<br>
 
   > Aplicación Java
     - jar -xvf fichero.jar Extraigo el código de java
