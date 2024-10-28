@@ -67,7 +67,7 @@
    - Ghira : Desemblador hecho en java para fichero elf<br>
 
   > Ingeniera inversa (Windows)
-   - IDAfree : Desemsamplador
+   - IDAfree : Desemsamblador
  
    - Peutils
       Peid : Identificado si hay ofuscación del binario<br>
@@ -175,31 +175,32 @@
     - Capinfo Muestra informacion de la captura del tráfico de red.<br>
     - Tshark 
        tshark -z -help : Muestra varios parámetros para obtener estadísticas <br>
-        tshark -r fichero.pcap -z -q http,tree<br>
-        tshark -r fichero.pcap -q -z endpoints,ip  : Estadisticas sobre ip<br>
-        tshark -r fichro.pcap -q -z io,phs : Estadísticas por protocolo<br>
-        tshark -r fichero.pcap -q -z endpoints,tcp  : Estadísticas por ip y puerto<br>
-        tshark -r fichero.pcap -q -z conv,eth : Estadísticas por mac<br>
-        tshark -r fichero.pcap -q -z conv,ip : Estadísticas por ip<br>
-        tshark -r fichero.pcap -q -z conv,tcp : Estadísticas por tcp<br>
-        tshark -r fichero.pcap -q -z ip_ttl,tree : Estadísticas por ttl<br>
-        tshark -r fichero.pcap -q -z ip_srcdst,tree : Estadísticas por ip origen y destino <br>
-        tshark -r fichero.pcaq -q -z http_req,tree : Estadísticas por peticion http<br>
+       tshark -r fichero.pcap -z -q http,tree<br>
+       tshark -r fichero.pcap -q -z endpoints,ip  : Estadisticas sobre ip<br>
+       tshark -r fichro.pcap -q -z io,phs : Estadísticas por protocolo<br>
+       tshark -r fichero.pcap -q -z endpoints,tcp  : Estadísticas por ip y puerto<br>
+       tshark -r fichero.pcap -q -z conv,eth : Estadísticas por mac<br>
+       tshark -r fichero.pcap -q -z conv,ip : Estadísticas por ip<br>
+       tshark -r fichero.pcap -q -z conv,tcp : Estadísticas por tcp<br>
+       tshark -r fichero.pcap -q -z ip_ttl,tree : Estadísticas por ttl<br>
+       tshark -r fichero.pcap -q -z ip_srcdst,tree : Estadísticas por ip origen y destino <br>
+       tshark -r fichero.pcaq -q -z http_req,tree : Estadísticas por peticion http<br>
 
-       tshark -nr capture.pcap -V <br>
-       tshark -nr capture.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
-       tshark -nr capture.pcap --export-objects smb,tmpfolder<br>
-       tshark -nr capture.pcap -Y "dns && dns.qry.name contains 'API'" : Muestra las peticiones dns que contenga la palabra API <br>
-       tshark -nr capture.pcap -Y "frame contains 'MAIL FROM'" : Muestra el trafico que contenga trafico de red smtp<br>
-       tshark -nr capture.pcap -Y "tcp" -T fields -e tcp.payload : Muestra el trafico tcp-data en hexadecimal<br>
-       tshark -nr wannacry_traffic.pcap -Y "ftp-data" -T fields -e tcp.payload | xxd -p -r : Mismo anterior pero convertiendo la salida a ascii<br>
+       tshark -nr fichero.pcap -V <br>
+       tshark -nr fichero.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
+       tshark -nr fichero.pcap --export-objects smb,tmpfolder<br>
+       tshark -nr fichero.pcap -Y "dns && dns.qry.name contains 'API'" : Muestra las peticiones dns que contenga la palabra API <br>
+       tshark -nr fichero.pcap -Y "frame contains 'MAIL FROM'" : Muestra el trafico que contenga trafico de red smtp<br>
+       tshark -nr fichero.pcap -Y "tcp" -T fields -e tcp.payload : Muestra el trafico tcp-data en hexadecimal<br>
+       tshark -nr fichero.pcap -Y "tcp.port == 1337" -T fields -e data > dump.raw : Exporta trafico tcp del puerto 1337<br>
+       tshark -nr fichero.pcap -Y "ftp-data" -T fields -e tcp.payload | xxd -p -r : Mismo anterior pero convertiendo la salida a ascii<br>
        tshark -nr capture.pcap -Y "ftp-data" -x : Muestra el trafico en formato hex y ascii<br>
 
   > Aplicación Java
-    - jar -xvf fichero.jar : Extraigo el código de java
-    - javap -c clase.class : Muestro el contenido 
-    - https://www.decompiler.com/
-    - Jd-gui
+    - jar -xvf fichero.jar : Extraigo el código de java <br>
+    - javap -c clase.class : Muestro el contenido  <br>
+    - Web Decompiler https://www.decompiler.com/ <br>
+    - Jd-gui <br>
 
   > Análisis de malware en pdf
      - Peepdf <a href="https://code.google.com/archive/p/peepdf/wikis/Commands.wiki#sctest">Peepdf wiki</a> <br>peepdf -fil sample.pdf 
