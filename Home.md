@@ -184,7 +184,7 @@
         tshark -r fichero.pcap -q -z conv,tcp : Estadísticas por tcp<br>
         tshark -r fichero.pcap -q -z ip_ttl,tree : Estadísticas por ttl<br>
         tshark -r fichero.pcap -q -z ip_srcdst,tree : Estadísticas por ip origen y destino <br>
-
+        tshark -r fichero.pcaq -q -z http_req,tree : Estadísticas por peticion http<br>
 
        tshark -nr capture.pcap -V <br>
        tshark -nr capture.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
@@ -232,14 +232,7 @@
      - EmlAnalyzer
        EmlAnalyzer -i correo.eml
        EmlAnalyzer --head -i correo.eml
-       EmlAnalyzer --extract-all -i correo.eml
-
-       r2 -d your_binary
-       Inside the r2 shell
-       aa
-       pdf @main
-       To use the decompiler
-       r2dec your_binary
+       EmlAnalyzer --extract-all -i correo.eml 
 
 ***
 # Pentesting
