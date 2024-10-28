@@ -196,8 +196,8 @@
        tshark -nr capture.pcap -Y "ftp-data" -x : Muestra el trafico en formato hex y ascii<br>
 
   > Aplicación Java
-    - jar -xvf fichero.jar Extraigo el código de java
-    - javap -c clase.class Muestro el contenido 
+    - jar -xvf fichero.jar : Extraigo el código de java
+    - javap -c clase.class : Muestro el contenido 
     - https://www.decompiler.com/
     - Jd-gui
 
@@ -287,6 +287,8 @@
    ## Web 
    - Gobuster: gobuster dir -r -u http://IP -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
    - Dirb: dirb http://IP/admin /usr/share/seclists/Discovery/Web-Content/common.txt  
+   - Feroxbuster: 
+
    - Burpsuite
    - OWASP ZAP
   
@@ -298,9 +300,8 @@
 
    ## Fuerza bruta
    - Hydra
-     hydra -l user -P rockyou.txt http-post-form “/login:username=^USER^&password=^PASS^:incorrect” -V <br>
+     hydra -l user -P rockyou.txt http-post-form “&_url=&_user=^USER^&_pass=^PASS^&_token=Hb2EbALjENgA6maJQU6vBl6oyAqrG2bx:R=302" -I
      hydra -l molly -P wordlists/rockyou.txt -t 4 10.10.231.110 ssh <br>
-
    
 # 5. Hacking
 # 6. Escalado privilegios
