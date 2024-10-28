@@ -28,6 +28,7 @@
 
   > Rooktit chequeo
    - RKHunter<br>
+
    - chkrootkit -c -sk<br>
  
   > Ingeniera inversa (Linux)
@@ -36,6 +37,7 @@
    - Objdump -s fichero : Muestra contenido de las secciones en formato hexadecimal y ASCII<br>
 
    - Readelf -a fichero_elf : Muestra información sobre fichero elf.<br>
+
    - nm --format sysv simple  : Muestra simbolos, seccion y valor.<br>
 
    - Strace -f /bin/ls : Muestra las llamdas del programa<br> 
@@ -49,8 +51,7 @@
    - Binary Analysis platform BAP : Plataforma de reverse engineering
 
    - Radare2 : Debugger<br>
-       r2 -d your_binary<br>
-       Inside the r2 shell<br>
+       r2 -d fichero.bin<br>
        aaa<br>
        iz : Muestra string de la sección data<br>
        izz : Muestra string de todas las secciones<br>
@@ -59,7 +60,7 @@
        s 0x1111 px 16<br> : Muestro contenido de la dirección 0x1111
       
        To use the decompiler<br>
-       r2dec your_binary<br>
+       r2dec fichero.bin<br>
        rabin2 -z fichero : Muestra strings del fichero binario <br>
        rabin2 -I fichero : Muestra resumen del fichero binario <br>
 
@@ -173,6 +174,11 @@
   > Tráfico de red  
     - Capinfo Muestra informacion de la captura del tráfico de red.<br>
     - Tshark 
+       tshark -z -help : Muestra varios parámetros para obtener estadísticas <br>
+        tshark -r fichero.pcap -z -q http,tree<br>
+        tshark -r fichero.pcap -q -z endpoints,ip  : Estadisticas sobre ip<br>
+        tshark -r fichro.pcap -q -z io,phs : Estadísticas por protocolo<br>
+
        tshark -nr capture.pcap -V <br>
        tshark -nr capture.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
        tshark -nr capture.pcap --export-objects smb,tmpfolder<br>
