@@ -180,6 +180,11 @@
         tshark -r fichro.pcap -q -z io,phs : Estadísticas por protocolo<br>
         tshark -r fichero.pcap -q -z endpoints,tcp  : Estadísticas por ip y puerto<br>
         tshark -r fichero.pcap -q -z conv,eth : Estadísticas por mac<br>
+        tshark -r fichero.pcap -q -z conv,ip : Estadísticas por ip<br>
+        tshark -r fichero.pcap -q -z conv,tcp : Estadísticas por tcp<br>
+        tshark -r fichero.pcap -q -z ip_ttl,tree : Estadísticas por ttl<br>
+        tshark -r fichero.pcap -q -z ip_srcdst,tree : Estadísticas por ip origen y destino <br>
+
 
        tshark -nr capture.pcap -V <br>
        tshark -nr capture.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
