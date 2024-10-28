@@ -59,12 +59,12 @@
        s main<br> pdf<br> : Muestro la función principal
        s 0x1111 px 16<br> : Muestro contenido de la dirección 0x1111
       
-       To use the decompiler<br>
+       Descompilar<br>
        r2dec fichero.bin<br>
        rabin2 -z fichero : Muestra strings del fichero binario <br>
        rabin2 -I fichero : Muestra resumen del fichero binario <br>
 
-   - Ghira : Desemblador en java<br>
+   - Ghira : Desemblador hecho en java para fichero elf<br>
 
   > Ingeniera inversa (Windows)
    - IDAfree : Desemsamplador
@@ -178,6 +178,8 @@
         tshark -r fichero.pcap -z -q http,tree<br>
         tshark -r fichero.pcap -q -z endpoints,ip  : Estadisticas sobre ip<br>
         tshark -r fichro.pcap -q -z io,phs : Estadísticas por protocolo<br>
+        tshark -r fichero.pcap -q -z endpoints,tcp  : Estadísticas por ip y puerto<br>
+        tshark -r fichero.pcap -q -z conv,eth : Estadísticas por mac<br>
 
        tshark -nr capture.pcap -V <br>
        tshark -nr capture.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
