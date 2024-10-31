@@ -234,6 +234,10 @@
        EmlAnalyzer -i correo.eml
        EmlAnalyzer --head -i correo.eml
        EmlAnalyzer --extract-all -i correo.eml 
+  > Utiles
+     - Copiar archivos entre equipos con scp
+       scp ./"raspberry pi.txt" pi@192.168.1.126:/home/pi :Copia los ficheros del local a remoto
+       scp pi@192.168.1.126:/home/pi/*.py . :Copia los fichero desde el host remoto linux al local
 
 ***
 # Pentesting
