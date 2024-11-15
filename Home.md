@@ -56,14 +56,18 @@
    - Binary Analysis platform BAP : Plataforma de reverse engineering
 
    - Radare2 : Debugger<br>
-       r2 -d fichero.bin<br>
-       aaa<br>
-       iz : Muestra string de la sección data<br>
-       izz : Muestra string de todas las secciones<br>
-       axt @@ str.* : Muestra donde se usan las string<br>
-       s main<br> pdf<br> : Muestro la función principal
-       s 0x1111 px 16<br> : Muestro contenido de la dirección 0x1111
-      
+       r2 -d fichero.elf<br>
+       aaa : Analisis automátizo.<br>
+       iS: Listar las secciones del archivo elf.<br>
+       iz : Muestra string de la sección data.<br>
+       izz : Muestra string de todas las secciones.<br>
+
+       s main<br> pdf<br> : Muestro la función principal y descompilo.<br>
+
+       s 0x1111 <br> : Muestro contenido de la dirección 0x1111.<br>      
+
+       axt @@ str.* : Muestra donde se usan las string.<br>
+
        Descompilar<br>
        r2dec fichero.bin<br>
        rabin2 -z fichero : Muestra strings del fichero binario <br>
