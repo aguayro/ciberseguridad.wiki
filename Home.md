@@ -40,7 +40,8 @@
 
    - nm --format sysv simple  : Muestra simbolos, seccion y valor.<br>
 
-   - Strace -f /bin/ls : Muestra las llamdas del programa<br> 
+   - Strace -f /bin/ls : Muestra las llamadas del programa<br> 
+   - Ltrace fichero.elf : Muestra las llamadas del programa<br>
 
    - Readelf -h /bin/ls : Muestra información sobre el fichero ELF<br>
 
@@ -60,7 +61,10 @@
        aaa : Analisis automátizo.<br>
        iS: Listar las secciones del archivo elf.<br>
        iz : Muestra string de la sección data.<br>
-       izz : Muestra string de todas las secciones.<br>
+       is~FUNC : Muestra string de las funciones.<br>
+       izz : Muestra string de todas las secciones.<br>  
+
+       afv : Muestra las variables en la sección actual.<br>           
 
        s main<br> pdf<br> : Muestro la función principal y descompilo.<br>
 
