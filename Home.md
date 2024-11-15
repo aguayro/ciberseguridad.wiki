@@ -32,33 +32,33 @@
    - chkrootkit -c -sk<br>
  
   > Ingeniera inversa (Linux)
-   - Objdump -a fichero : Información genérica sobre la cabecera de en que lenguaje está desarrollado<br>
-   - Objdump -d fichero : Desensamblar el código<br>
-   - Objdump -s fichero : Muestra contenido de las secciones en formato hexadecimal y ASCII<br>
+   - Objdump -a fichero : Información genérica sobre la cabecera de en que lenguaje está desarrollado.<br>
+   - Objdump -d fichero : Desensamblar el código.<br>
+   - Objdump -s fichero : Muestra contenido de las secciones en formato hexadecimal y ASCII.<br>
 
    - Readelf -a fichero_elf : Muestra información sobre fichero elf.<br>
 
-   - nm --format sysv simple  : Muestra simbolos, seccion y valor.<br>
+   - nm --format sysv simple  : Muestra simbolos, sección y valor.<br>
 
-   - Strace -f /bin/ls : Muestra las llamadas del programa<br> 
-   - Ltrace fichero.elf : Muestra las llamadas del programa<br>
+   - Strace -f /bin/ls : Muestra las llamadas del programa.<br> 
+   - Ltrace fichero.elf : Muestra las llamadas del programa.<br>
 
-   - Readelf -h /bin/ls : Muestra información sobre el fichero ELF<br>
+   - Readelf -h /bin/ls : Muestra información sobre el fichero ELF.<br>
 
-   - Gdb -d fichero : Debugger paso a paso para ELF<br>
+   - Gdb -d fichero : Debugger paso a paso para ELF.<br>
        gdb > info functions : Muestra las funciones definidas en el binario elf.<br>
        gdb > b *0x0000000000400570 : Establece un breakpoint en una dirección de memoria.<br>
        gdb > run : Lanzamos el programa hasta el breakpint fijado.<br>
        gdb > info registers: Mostramos los registros, interesantes rdx y rax.<br>
        gdb > x/s 0x7fffffffe140 : Mostramos el contenido de la dirección de memoria.<br>
 
-   - Cutter : Aplicación de reverse engineering (muy interesante)
+   - Cutter : Aplicación de reverse engineering.
 
-   - Binary Analysis platform BAP : Plataforma de reverse engineering
+   - Binary Analysis platform BAP : Plataforma de reverse engineering.
 
    - Radare2 : Debugger<br>
        r2 -d fichero.elf<br>
-       aaa : Analisis automátizo.<br>
+       aaa : Analisis automátizado.<br>
        iS: Listar las secciones del archivo elf.<br>
        iz : Muestra string de la sección data.<br>
        is~FUNC : Muestra string de las funciones.<br>
@@ -72,8 +72,6 @@
 
        axt @@ str.* : Muestra donde se usan las string.<br>
 
-       Descompilar<br>
-       r2dec fichero.bin<br>
        rabin2 -z fichero : Muestra strings del fichero binario <br>
        rabin2 -I fichero : Muestra resumen del fichero binario <br>
 
