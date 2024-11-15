@@ -44,9 +44,14 @@
 
    - Readelf -h /bin/ls : Muestra información sobre el fichero ELF<br>
 
-   - Gdb -d fichero : Debugger paso a paso<br>
+   - Gdb -d fichero : Debugger paso a paso para ELF<br>
+       gdb > info functions : Muestra las funciones definidas en el binario elf.<br>
+       gdb > b *0x0000000000400570 : Establece un breakpoint en una dirección de memoria.<br>
+       gdb > run : Lanzamos el programa hasta el breakpint fijado.<br>
+       gdb > info registers: Mostramos los registros, interesantes rdx y rax.<br>
+       gdb > x/s 0x7fffffffe140 : Mostramos el contenido de la dirección de memoria.<br>
 
-   - Cutter : Plataforma de reverse engineering (muy interesante)
+   - Cutter : Aplicación de reverse engineering (muy interesante)
 
    - Binary Analysis platform BAP : Plataforma de reverse engineering
 
