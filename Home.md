@@ -185,17 +185,18 @@
   > Tráfico de red  
     - Capinfo Muestra informacion de la captura del tráfico de red.<br>
     - Tshark 
-       tshark -z -help : Muestra varios parámetros para obtener estadísticas <br>
+       Estadisticas
+       tshark -z -help Muestra varios parámetros para obtener estadísticas <br>
        tshark -r fichero.pcap -z -q http,tree<br>
-       tshark -r fichero.pcap -q -z endpoints,ip  : Estadisticas sobre ip<br>
-       tshark -r fichro.pcap -q -z io,phs : Estadísticas por protocolo<br>
-       tshark -r fichero.pcap -q -z endpoints,tcp  : Estadísticas por ip y puerto<br>
-       tshark -r fichero.pcap -q -z conv,eth : Estadísticas por mac<br>
-       tshark -r fichero.pcap -q -z conv,ip : Estadísticas por ip<br>
-       tshark -r fichero.pcap -q -z conv,tcp : Estadísticas por tcp<br>
-       tshark -r fichero.pcap -q -z ip_ttl,tree : Estadísticas por ttl<br>
-       tshark -r fichero.pcap -q -z ip_srcdst,tree : Estadísticas por ip origen y destino <br>
-       tshark -r fichero.pcaq -q -z http_req,tree : Estadísticas por peticion http<br>
+       tshark -r fichero.pcap -q -z endpoints,ip  Estadisticas sobre ip<br>
+       tshark -r fichro.pcap -q -z io,phs  Estadísticas por protocolo<br>
+       tshark -r fichero.pcap -q -z endpoints,tcp   Estadísticas por ip y puerto<br>
+       tshark -r fichero.pcap -q -z conv,eth  Estadísticas por mac<br>
+       tshark -r fichero.pcap -q -z conv,ip Estadísticas por ip<br>
+       tshark -r fichero.pcap -q -z conv,tcp  Estadísticas por tcp<br>
+       tshark -r fichero.pcap -q -z ip_ttl,tree  Estadísticas por ttl<br>
+       tshark -r fichero.pcap -q -z ip_srcdst,tree  Estadísticas por ip origen y destino <br>
+       tshark -r fichero.pcaq -q -z http_req,tree  Estadísticas por peticion http<br>
 
        tshark -nr fichero.pcap -V <br>
        tshark -nr fichero.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
