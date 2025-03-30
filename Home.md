@@ -202,8 +202,7 @@
        tshark -r [capture.pcap] -z expert -q # Muestra paquetes con anomalias<br>
        tshark -r [capture.pcap] -z dns,tree # Muestra estadisticas de las peticiones dns <br>
        tshark -n -r [capture.pcap] # Muestra datos de la capa 3 y 4 sin resolver <br>
-
-       tshark -nr fichero.pcap -V <br>
+       tshark -nr [capture.pcap] -V <br>
        tshark -r [capture.pcap] -Y "tcp.analysis.retransmission" # Muestra retransmisiones de paquetes <br>
        tshark -r [capture.pcap] -z credentials -q # Guarda las credenciales en texto plano <br>
        tshark -r [capture.pcap] -z follow,tcp,ascii,1 -q # Muestra seguimiento de una traza tcp (se peude seguir stream tcp, udp, http) <br>
