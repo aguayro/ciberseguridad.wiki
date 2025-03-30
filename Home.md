@@ -187,18 +187,26 @@
     - Tshark 
        Estadisticas
        tshark -z -help Muestra varios parámetros para obtener estadísticas <br>
-       tshark -r fichero.pcap -z -q http,tree<br>
-       tshark -r fichero.pcap -q -z endpoints,ip  Estadisticas sobre ip<br>
-       tshark -r fichro.pcap -q -z io,phs  Estadísticas por protocolo<br>
-       tshark -r fichero.pcap -q -z endpoints,tcp   Estadísticas por ip y puerto<br>
-       tshark -r fichero.pcap -q -z conv,eth  Estadísticas por mac<br>
-       tshark -r fichero.pcap -q -z conv,ip Estadísticas por ip<br>
-       tshark -r fichero.pcap -q -z conv,tcp  Estadísticas por tcp<br>
-       tshark -r fichero.pcap -q -z ip_ttl,tree  Estadísticas por ttl<br>
-       tshark -r fichero.pcap -q -z ip_srcdst,tree  Estadísticas por ip origen y destino <br>
-       tshark -r fichero.pcaq -q -z http_req,tree  Estadísticas por peticion http<br>
+       tshark -r [capture.pcap] -z -q http,tree<br>
+       tshark -r [capture.pcap] -q -z endpoints,ip  # Estadisticas sobre ip<br>
+       tshark -r [capture.pcap] -qz io,phs # Estadisticas por protocolo que nos interese revisar tcp, udp<br>
+       tshark -r [capture.pcap] -qz plen,tree,udp # Muestra estadisticas de tamaño del paquete sobre un protocolo<br>
+       tshark -r [capture.pcap] -q -z io,phs  # Estadísticas por protocolo<br>
+       tshark -r [capture.pcap] -q -z endpoints,tcp  # Estadísticas por ip y puerto<br>
+       tshark -r [capture.pcap] -q -z conv,eth  # Estadísticas por mac<br>
+       tshark -r [capture.pcap] -q -z conv,ip # Estadísticas por ip<br>
+       tshark -r [capture.pcap] -q -z conv,tcp  # Estadísticas por tcp<br>
+       tshark -r [capture.pcap] -q -z ip_ttl,tree  # Estadísticas por ttl<br>
+       tshark -r [capture.pcap] -q -z ip_srcdst,tree  # Estadísticas por ip origen y destino <br>
+       tshark -r [capture.pcap] -q -z http_req,tree  # Estadísticas por peticion http<br>
+       tshark -r [capture.pcap] -z expert -q # Muestra paquetes con anomalias<br>
+       tshark -r [capture.pcap] -z dns,tree # Muestra estadisticas de las peticiones dns <br>
+       tshark -n -r [capture.pcap] # Muestra datos de la capa 3 y 4 sin resolver <br>
 
        tshark -nr fichero.pcap -V <br>
+       tshark -r [capture.pcap] -Y "tcp.analysis.retransmission" # Muestra retransmisiones de paquetes <br>
+       tshark -r [capture.pcap] -z credentials -q # Guarda las credenciales en texto plano <br>
+       tshark -r [capture.pcap] -z follow,tcp,ascii,1 -q # Muestra seguimiento de una traza tcp (se peude seguir stream tcp, udp, http) <br>
        tshark -nr fichero.pcap --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
        tshark -nr fichero.pcap --export-objects smb,tmpfolder<br>
        tshark -nr fichero.pcap -Y "dns && dns.qry.name contains 'API'" : Muestra las peticiones dns que contenga la palabra API <br>
