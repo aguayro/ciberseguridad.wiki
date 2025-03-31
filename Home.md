@@ -208,14 +208,17 @@
        tshark -r [capture.pcap] -z follow,tcp,ascii,1 -q # Muestra seguimiento de una traza tcp (se peude seguir stream tcp, udp, http) <br>
        tshark -nr [capture.pcap] --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
        tshark -nr [capture.pcap] --export-objects smb,tmpfolder<br>
-       tshark -nr [capture.pcap] -Y "dns && dns.qry.name contains 'API'" : Muestra las peticiones dns que contenga la palabra API <br>
        tshark -nr [capture.pcap] -Y "frame contains 'MAIL FROM'" : Muestra el trafico que contenga trafico de red smtp<br>
+       <br>TCP<br>
        tshark -nr [capture.pcap] -Y "tcp" -T fields -e tcp.payload : Muestra el trafico tcp-data en hexadecimal<br>
        tshark -nr [capture.pcap] -Y "tcp.port == 1337" -T fields -e data > dump.raw : Exporta trafico tcp del puerto 1337<br>
        tshark -nr [capture.pcap] -Y "ftp-data" -T fields -e tcp.payload | xxd -p -r : Mismo anterior pero convertiendo la salida a ascii<br>
        tshark -nr [capture.pcap] -Y "ftp-data" -x : Muestra el trafico en formato hex y ascii<br>
        tshark -r [capture.pcap] -Y "tcp.stream eq 5" -w frame4.pcap # Muestra una frame en concreto y lo guarda en un fichero <br>
+       <p>DNS<p>
+       tshark -r [capture.pcap] -Y “dns.qry.type == 1” # Muestra las entradas DNS
        tshark -r [capture.pcap] -Y “dns.flags.response ==0” -T fields -e dns.qry.name | cut -d “.” -f1 | tr -d “\n” # Muestra los campos dns
+       tshark -nr [capture.pcap] -Y "dns && dns.qry.name contains 'API'" : Muestra las peticiones dns que contenga la palabra API <br>
 
   > Aplicación Java
     - jar -xvf fichero.jar : Extraigo el código de java <br>
