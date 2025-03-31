@@ -215,6 +215,7 @@
        tshark -r [capture.pcap] --export-objects http,/home/kali/extracted-by-tshark -q # Extrae objetos http, se puede usar por smb
        tshark -r [capture.pcap] -Y "http" -T fields -e http.response.line
        tshark -r [capture.pcap] -Y "http" -T fields -e http.file_data | grep '<a href='
+       tshark -r [capture.pcap] -Y "http" -T fields -e http.file_data > pagina.html # reconstruye la url
 
        <p>TCP</p>
        tshark -nr [capture.pcap] -Y "tcp" -T fields -e tcp.payload : Muestra el trafico tcp-data en hexadecimal<br>
