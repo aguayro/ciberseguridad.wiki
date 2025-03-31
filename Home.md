@@ -192,7 +192,7 @@
        tshark -r [capture.pcap] -z -q http,tree<br>
        tshark -r [capture.pcap] -q -z endpoints,ip  # Estadisticas sobre ip<br>
        tshark -r [capture.pcap] -qz io,phs # Estadisticas por protocolo que nos interese revisar tcp, udp<br>
-       tshark -r [capture.pcap] -qz plen,tree,udp # Muestra estadisticas de tamaño del paquete sobre un protocolo<br>
+       tshark -r [capture.pcap] -qz plen,tree[,udp] # Muestra estadisticas de tamaño del paquete sobre un protocolo<br>
        tshark -r [capture.pcap] -q -z io,phs  # Estadísticas por protocolo<br>
        tshark -r [capture.pcap] -q -z endpoints,tcp  # Estadísticas por ip y puerto<br>
        tshark -r [capture.pcap] -q -z conv,eth  # Estadísticas por mac<br>
@@ -208,11 +208,11 @@
 
        tshark -r [capture.pcap] -z credentials -q # Guarda las credenciales en texto plano <br>
        tshark -nr [capture.pcap] --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
-       tshark -nr [capture.pcap] --export-objects smb,tmpfolder # Exporta los objetos smb<br>
        tshark -nr [capture.pcap] -Y "frame contains 'MAIL FROM'" # Muestra el trafico que contenga trafico de red smtp<br>
 
        <p>HTTP</p>
        tshark -r [capture.pcap] -Y "http.request" -T fields -e http.host -e http.request.uri <br>
+       tshark -r [capture.pcap] --export-objects http,/home/kali/extracted-by-tshark -q # Extrae objetos http, se puede usar por smb
 
        <p>TCP</p>
        tshark -nr [capture.pcap] -Y "tcp" -T fields -e tcp.payload : Muestra el trafico tcp-data en hexadecimal<br>
