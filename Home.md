@@ -213,6 +213,8 @@
        <p>HTTP</p>
        tshark -r [capture.pcap] -Y "http.request" -T fields -e http.host -e http.request.uri <br>
        tshark -r [capture.pcap] --export-objects http,/home/kali/extracted-by-tshark -q # Extrae objetos http, se puede usar por smb
+       tshark -r [capture.pcap] -Y "http" -T fields -e http.response.line
+       tshark -r [capture.pcap] -Y "http" -T fields -e http.file_data | grep '<a href='
 
        <p>TCP</p>
        tshark -nr [capture.pcap] -Y "tcp" -T fields -e tcp.payload : Muestra el trafico tcp-data en hexadecimal<br>
@@ -221,9 +223,17 @@
        tshark -r [capture.pcap] -z follow,tcp,ascii,1 -q # Muestra seguimiento de una traza tcp (se peude seguir stream tcp, udp, http) <br>
 
        <p>FTP</p>
-       tshark -nr [capture.pcap] -Y "ftp-data" -T fields -e tcp.payload | xxd -p -r : Mismo anterior pero convertiendo la salida a ascii<br>
-       tshark -nr [capture.pcap] -Y "ftp-data" -x : Muestra el trafico en formato hex y ascii<br>
-       tshark -r [capture.pcap] -Y "tcp.stream eq 5" -w frame4.pcap # Muestra una frame en concreto y lo guarda en un fichero <br>
+       tshark -nr [capture.pcap] -Y "ftp-data" -T fields -e tcp.payload | xxd -p -r : Mismo anterior pero convertiendo la salida a ascii
+       tshark -nr [capture.pcap] -Y "ftp-data" -x : Muestra el trafico en formato hex y ascii
+       tshark -r [capture.pcap] -Y "tcp.stream eq 5" -w frame4.pcap # Muestra una frame en concreto y lo guarda en un fichero
+
+       TLS 1.2
+       tshark -r [capture.pcap] -Y "tls.handshake.type == 1 || tls.handshake.type == 2" -V
+       tshark -r [capture.pcap] -Y "tls.handshake.session_id || tls.handshake.random" -T fields -e tls.handshake.session_id -e tls.handshake.random
+       tshark -r [capture.pcap] -Y "tls.handshake.certificate" -V
+       tshark -r [capture.pcap] -o tls.keylog_file:/ruta/a/tls_keys.log -Y "tls"
+       tshark -r [capture.pcap] -T fields -e frame.time_relative -e ip.src -e ip.dst
+       tshark -r [capture.pcap] -Y "tls && tls.record.content_type == 23" -T fields -e data
 
        <p>DNS<p>
        tshark -r [capture.pcap] -Y “dns.qry.type == 1” # Muestra las entradas DNS
