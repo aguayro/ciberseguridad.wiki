@@ -208,8 +208,11 @@
 
        tshark -r [capture.pcap] -z credentials -q # Guarda las credenciales en texto plano <br>
        tshark -nr [capture.pcap] --disable-protocol wlan_mgt -Y "wlan.fc.type_subtype == 0x0004" -T fields -e data <br>   
-       tshark -nr [capture.pcap] --export-objects smb,tmpfolder<br>
-       tshark -nr [capture.pcap] -Y "frame contains 'MAIL FROM'" : Muestra el trafico que contenga trafico de red smtp<br>
+       tshark -nr [capture.pcap] --export-objects smb,tmpfolder # Exporta los objetos smb<br>
+       tshark -nr [capture.pcap] -Y "frame contains 'MAIL FROM'" # Muestra el trafico que contenga trafico de red smtp<br>
+
+       <p>HTTP</p>
+       tshark -r [capture.pcap] -Y "http.request" -T fields -e http.host -e http.request.uri <br>
 
        <p>TCP</p>
        tshark -nr [capture.pcap] -Y "tcp" -T fields -e tcp.payload : Muestra el trafico tcp-data en hexadecimal<br>
