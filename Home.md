@@ -224,8 +224,10 @@
 
        <p>DNS<p>
        tshark -r [capture.pcap] -Y “dns.qry.type == 1” # Muestra las entradas DNS
-       tshark -r [capture.pcap] -Y “dns.flags.response ==0” -T fields -e dns.qry.name | cut -d “.” -f1 | tr -d “\n” # Muestra los campos dns
        tshark -nr [capture.pcap] -Y "dns && dns.qry.name contains 'API'" : Muestra las peticiones dns que contenga la palabra API <br>
+       tshark -r [capture.pcap] -Y “dns.flags.response==0” -T fields -e dns.id # Busca el id del campos DNS
+       tshark -r [capture.pcap] -Y “dns.flags.response==0” -T fields -e dns.qry.name | awk ‘{print substr($0, 1, 1)}’ | tr -d ‘\n’ # Muestra los campos dns <br>
+       tshark -r [capture.pcap] -Y “dns.flags.response ==0” -T fields -e dns.qry.name | cut -d “.” -f1 | tr -d “\n” # Muestra los campos dns <br>
 
   > Aplicación Java
     - jar -xvf fichero.jar : Extraigo el código de java <br>
