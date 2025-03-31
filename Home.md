@@ -215,6 +215,7 @@
        tshark -nr [capture.pcap] -Y "ftp-data" -T fields -e tcp.payload | xxd -p -r : Mismo anterior pero convertiendo la salida a ascii<br>
        tshark -nr [capture.pcap] -Y "ftp-data" -x : Muestra el trafico en formato hex y ascii<br>
        tshark -r [capture.pcap] -Y "tcp.stream eq 5" -w frame4.pcap # Muestra una frame en concreto y lo guarda en un fichero <br>
+       tshark -r [capture.pcap] -Y “dns.flags.response ==0” -T fields -e dns.qry.name | cut -d “.” -f1 | tr -d “\n” # Muestra los campos dns
 
   > Aplicación Java
     - jar -xvf fichero.jar : Extraigo el código de java <br>
