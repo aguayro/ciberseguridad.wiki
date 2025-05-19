@@ -305,6 +305,21 @@
    -  Netdiscover: netdiscover -r IP/MASK
    -  Arp-scan: arp-scan -l
    -  Nmap: 
+       -A Modo agresivo (incluye -O -sV traceroute y scrpt NSE)
+       -sS Scaneo SYN
+       -sC Lanza script por defecto en busqueda de vulnerabilidades
+       -Script NSE Broadcast, brute, default. discovery, dos, exploit, external, fuzzer, intrusive, malware, safe, version y vuln.
+               --script=smb-enum-users,smb-enum-shares
+               --script http-put --script-args http-put.url='/toor/shell.php',http-put.file='./shell.php'
+               --script-help <nombre-script>
+               nmap --script-updatedb : Añadir un script propio o actualizar la base de datos ubicados en /usr/share/nmap/scripts
+               /usr/share/nmap/scripts/script.db : Ubicación del fichero de texto que contiene las claves
+               nmap --script=ftp-brute --script-args user=admin,passdb=/usr/share/wordlists/rockyou.txt 192.168.1.100
+               nmap --script=ftp-brute --script-args userdb=/path/to/users.txt,passdb=/path/to/passwords.txt 192.168.1.100
+       nmap -p- --open -T[1-5] -v -n <ip> : Escaneo todos los puertos abiertos
+       nmap -p- -sS --min-rate 5000 --open -v -n -Pn <ip> -oG allports.txt : Escaneo silecciono de todos los puertos abiertos sin resolución ARP
+
+
 
 # 3. Vulnerabilidades
    - Metasploit
