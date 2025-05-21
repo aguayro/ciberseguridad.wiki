@@ -314,8 +314,10 @@
                --script-help <nombre-script>
                nmap --script-updatedb : Añadir un script propio o actualizar la base de datos ubicados en /usr/share/nmap/scripts
                /usr/share/nmap/scripts/script.db : Ubicación del fichero de texto que contiene las claves
-               nmap --script=ftp-brute --script-args user=admin,passdb=/usr/share/wordlists/rockyou.txt 192.168.1.100
-               nmap --script=ftp-brute --script-args userdb=/path/to/users.txt,passdb=/path/to/passwords.txt 192.168.1.100
+               nmap --script=ftp-brute --script-args user=admin,passdb=/usr/share/wordlists/rockyou.txt <ip>
+               nmap --script=ftp-brute --script-args userdb=/path/to/users.txt,passdb=/path/to/passwords.txt <ip>
+               nmap --script smb-enum-shares.nse,smb-enum-users.nse -p 139,445 <ip>
+
        nmap -p- --open -T[1-5] -v -n <ip> : Escaneo todos los puertos abiertos
        nmap -p- -sS --min-rate 5000 --open -v -n -Pn <ip> -oG allports.txt : Escaneo silecciono de todos los puertos abiertos sin resolución ARP
 
@@ -328,14 +330,16 @@
 # 4. Enumeración
    ## NetBios (Linux)
    - nmap -sV --script nbstat.nse IP
-   - nmap --script smb-enum* -p 445 ip
-   - map --script smb-vuln* -p 445 ip
-   - nmblookup -A ip
-   - enum4linux -a 192.168.56.136
-   - enum4linux-ng -A 192.168.56.136
-   - smbclient -N -L \\\IP (recursos que se comparten)
-   - smbclient -N  \\\IPs\\share (conexión recurso compartido)
-   - crackmapexec smb ip
+   - nmap --script smb-enum* -p 139,445 <ip>
+   - map --script smb-vuln* -p 139,445 <ip>
+   - nmap --script smb-brute -p 139,445 <ip>
+   - nmblookup -A <ip>
+   - nbtscan <ip>
+   - enum4linux -a <ip>
+   - enum4linux-ng -A <ip>
+   - smbclient -N -L \\\<ip> (recursos que se comparten)
+   - smbclient -N  \\\<ip>\\share (conexión recurso compartido)
+   - crackmapexec smb <ip> (En desuso)
 
    ## NetBios (Windows)
    - net use
