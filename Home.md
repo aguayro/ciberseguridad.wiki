@@ -320,6 +320,8 @@
                nmap --script=ftp-brute --script-args user=admin,passdb=/usr/share/wordlists/rockyou.txt <ip>
                nmap --script=ftp-brute --script-args userdb=/path/to/users.txt,passdb=/path/to/passwords.txt <ip>
                nmap --script smb-enum-shares.nse,smb-enum-users.nse -p 139,445 <ip>
+               nmap --script vuln <ip>
+               nmap -f --script all <ip>
       
        nmap -p- --open -T[1-5] -v -n <ip> : Escaneo todos los puertos abiertos
 
