@@ -216,6 +216,7 @@
        tshark -r [capture.pcap] -Y "http" -T fields -e http.response.line
        tshark -r [capture.pcap] -Y "http" -T fields -e http.file_data | grep '<a href='
        tshark -r [capture.pcap] -Y "http" -T fields -e http.file_data > pagina.html # reconstruye la url
+       tshark -r [captura.pcap] -Y "http" -w http_trafico.pcap
 
 
        <p>TCP</p>
