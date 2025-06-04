@@ -217,6 +217,7 @@
        tshark -r [capture.pcap] -Y "http" -T fields -e http.file_data | grep '<a href='
        tshark -r [capture.pcap] -Y "http" -T fields -e http.file_data > pagina.html # reconstruye la url
 
+
        <p>TCP</p>
        tshark -nr [capture.pcap] -Y "tcp" -T fields -e tcp.payload : Muestra el trafico tcp-data en hexadecimal<br>
        tshark -nr [capture.pcap] -Y "tcp.port == 1337" -T fields -e data > dump.raw : Exporta trafico tcp del puerto 1337<br>
@@ -227,6 +228,8 @@
        tshark -nr [capture.pcap] -Y "ftp-data" -T fields -e tcp.payload | xxd -p -r : Mismo anterior pero convertiendo la salida a ascii
        tshark -nr [capture.pcap] -Y "ftp-data" -x : Muestra el trafico en formato hex y ascii
        tshark -r [capture.pcap] -Y "tcp.stream eq 5" -w frame4.pcap # Muestra una frame en concreto y lo guarda en un fichero
+       tshark -r [capture.pcap] -Y "http" -w http_trafico.pcap : Exporta todo el tráfico http y lo exporta al fichero http_trafico.pcap
+
 
        TLS 1.2
        tshark -r [capture.pcap] -Y "tls.handshake.type == 1 || tls.handshake.type == 2" -V
