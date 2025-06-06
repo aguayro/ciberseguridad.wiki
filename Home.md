@@ -1,6 +1,9 @@
 ## <span style="color: #3498db; font-size: 0.8em;"> Guía de comandos y referencias en ciberseguridad  wiki </span>
 
 # Análisis Forense
+  > Eric Zimmermand tools
+  https://ericzimmerman.github.io/#!index.md
+
   > Crear imágenes
     - d33dd<br>
       $ dc3dd if=/dev/sda of=/home/kali/imagen.img log=/home/kali/imagen.txt
