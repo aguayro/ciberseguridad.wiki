@@ -214,6 +214,10 @@
        tshark -nr [capture.pcap] -Y "frame contains 'MAIL FROM'" # Muestra el trafico que contenga trafico de red smtp<br>
        tshark -r [capture.pcap] -Y "tcp" -T fields -e ip.src -e ip.dst -e http.host -e tcp.stream
        tshark -r [capture.pcap] -Y "tcp.stream == 20 and tcp.payload"  -T fields -e tcp.payload
+       tshark -nn -r [capture.pcap] -Y "tcp.stream == 20 and tcp.payload" -x : Muestra la secuencia 20 el payload en formato hexadecimal y texto.
+        :tshark -nn -r tareas.pcapng -Y "tcp.stream == 20" -T fields -e tcp.payload | xxd -r -p
+ Muestra payload de  la secuencia 20 en formato ascii
+
 
        <p>HTTP</p>
        tshark -r [capture.pcap] -Y "http.request" -T fields -e http.host -e http.request.uri <br>
