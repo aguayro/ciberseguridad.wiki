@@ -359,9 +359,17 @@
    - smbclient -N  \\\<ip>\\share (conexión recurso compartido)
    - crackmapexec smb <ip> (En desuso)
 
-   ## NetBios (Windows)
-   - net use
+   ## Enumeración (Windows)
+   ## usuarios
+   - whoami /priv : Privilegios del usuario actual
+   - net user : Lista de detalles del usuario
+   - net users : Lista de usuarios
+   - qwinsta : Usuarios que han iniciado sessión
+   - net localgroup : Grupos de usuarios definidos
    - netstat -a ip / hostname
+   
+   ## Enumeración del sistema
+   - systeminfo
 
    ## RPC and SMB Enumeration
    - nmap --script msrpc-enum -p 135 ip
