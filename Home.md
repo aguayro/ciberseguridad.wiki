@@ -22,6 +22,7 @@
     - find / -type f -executable 2>/dev/null<br>
     - find / -type f -perm -u=s 2>/dev/null Muestra fichero con SetUID activo<br>
     - find / -type f -a \( -perm -u+s -o -perm -g+s \) -exec ls -l {} \; 2> /dev/null<br>
+    - find / -type f -perm -04000 -ls 2>/dev/null
     - chkrootkit<br>
     - String<br>
     - Debsum  -e -s (Sólo debian) comprueba integridad del ficheros<br>
