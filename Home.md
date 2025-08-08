@@ -384,9 +384,9 @@
 
    ## Web 
    - Gobuster: gobuster dir -r -u http://IP -w /usr/share/seclists/Discovery/Web-Content/common.txt -x txt,php,html
+   - Wfuzz:  wfuzz -c -z file,/usr/share/wfuzz/wordlist/webservices/ws-dirs.txt --hc 404 [url]/FUZZ  
    - Dirb: dirb http://IP/admin /usr/share/seclists/Discovery/Web-Content/common.txt  
    - Feroxbuster: 
-
    - Burpsuite
    - OWASP ZAP
   
