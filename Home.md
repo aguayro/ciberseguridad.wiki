@@ -310,10 +310,10 @@
    De mi recopilación adjunto lo siguiente:
 
 # 1. Reconocimiento  (OSINT)
-   - Web-check [web-check.xyz] <a href="https://web-check.xyz/</a>
-   - URL Scan <a href="https://urlscan.io">Url scan</a>
-   - DNS Dumpster <a href="https://dnsdumpster.com">Dns dumpster</a>
-   - Epios web <a href="https://epieos.com">Epios</a>
+   - Web-check: <a href="https://web-check.xyz/</a>
+   - URL Scan: <a href="https://urlscan.io">Url scan</a>
+   - DNS Dumpster: <a href="https://dnsdumpster.com">Dns dumpster</a>
+   - Epios: <a href="https://epieos.com">Epios</a>
 
 # 2. Escaneo de red
    -  Netdiscover: netdiscover -r IP/MASK
@@ -347,9 +347,6 @@
    - Nikto
 
 # 4. Enumeración
-   ## HTTP
-   - Curl:     curl --trace-ascii output.txt --trace-time https://url
-
    ## NetBios (Linux)
    - nmap -sV --script nbstat.nse IP
    - nmap --script smb-enum* -p 139,445 <ip>
@@ -392,6 +389,10 @@
    - Feroxbuster: 
    - Burpsuite
    - OWASP ZAP
+   - Curl: curl --trace-ascii output.txt --trace-time https://url <br>
+           curl -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/138.0" https://url <br>
+           curl -i https://url (Muestra cabecera y cuerpo html) <br>
+           curl -I https://url (Sólo muestra cabecera http) <br>
   
    ## SQL
    - Impacket - Mysqlserver: mssqlclient.py hostname/sa:password@ip -port 49992
