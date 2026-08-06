@@ -310,10 +310,10 @@
    De mi recopilación adjunto lo siguiente:
 
 # 1. Reconocimiento  (OSINT)
-   - [web-check.xyz](https://web-check.xyz/)
+   - Web-check [web-check.xyz] <a href="https://web-check.xyz/</a>
    - URL Scan <a href="https://urlscan.io">Url scan</a>
    - DNS Dumpster <a href="https://dnsdumpster.com">Dns dumpster</a>
-   - <a href="https://epieos.com">Epios</a>
+   - Epios web <a href="https://epieos.com">Epios</a>
 
 # 2. Escaneo de red
    -  Netdiscover: netdiscover -r IP/MASK
@@ -347,6 +347,9 @@
    - Nikto
 
 # 4. Enumeración
+   ## HTTP
+   - Curl:     curl --trace-ascii output.txt --trace-time https://url
+
    ## NetBios (Linux)
    - nmap -sV --script nbstat.nse IP
    - nmap --script smb-enum* -p 139,445 <ip>
